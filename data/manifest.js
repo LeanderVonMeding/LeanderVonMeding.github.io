@@ -51,7 +51,7 @@ window.PORTFOLIO = {
     "projekte": [
         {
             "slug": "2026-12-04 Baustellenbilder No7",
-            "titel": "Baustellenbilder No5",
+            "titel": "Baustellenbilder No7",
             "datum": "2026-12-04",
             "auftraggeber": "Leibniz Universität Hannover",
             "text": "",
@@ -259,7 +259,7 @@ window.PORTFOLIO = {
         },
         {
             "slug": "2026-10-28 Baustellenbilder No6",
-            "titel": "Baustellenbilder No4.1",
+            "titel": "Baustellenbilder No6",
             "datum": "2026-10-28",
             "auftraggeber": "Leibniz Universität Hannover",
             "text": "",
