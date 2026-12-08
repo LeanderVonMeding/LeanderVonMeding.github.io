@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L.v.M | Projekt</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Farbschema früh festlegen, damit beim Laden nichts blinkt:
+         Lightmode ist Standard, eine gespeicherte Wahl gewinnt -->
+    <script>
+        (function () {
+            var gespeichert = null;
+            try { gespeichert = localStorage.getItem('thema'); } catch (e) {}
+            document.documentElement.dataset.thema = gespeichert === 'dunkel' ? 'dunkel' : 'hell';
+        })();
+    </script>
+</head>
+<body data-seite="projekt">
+
+    <header class="kopf">
+        <a class="logo" href="index.html">&larr; Leander<br>von Meding</a>
+    </header>
+
+    <!-- Projekt-Slideshow, volle Bildschirmhöhe -->
+    <section class="hero">
+        <div class="slides" id="hero-slides"></div>
+        <div class="scroll-hinweis" aria-hidden="true"><span></span></div>
+    </section>
+
+    <main class="inhalt" id="inhalt">
+
+        <!-- Titel, Metadaten (Datum, Auftraggeber), Text -->
+        <section class="text-block" id="projekt-kopf">
+            <h1 id="proj-titel"></h1>
+            <span class="meta" id="proj-meta"></span>
+            <p id="proj-text"></p>
+        </section>
+
+        <!-- Contact Sheet der besten Bilder -->
+        <section class="contact-sheet" id="foto-raster"></section>
+
+        <!-- Honorable Mentions (nur sichtbar, wenn vorhanden) -->
+        <section class="hm-block" id="hm-block">
+            <h2 class="hm-titel">Honorable Mentions</h2>
+            <section class="contact-sheet" id="hm-raster"></section>
+        </section>
+
+    </main>
+
+    <footer class="inhalt fuss">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+    </footer>
+
+    <!-- Lightbox (wird von main.js gefüllt und gesteuert):
+         links/rechts am Rand blättern, sonst schließt jeder Klick -->
+    <div id="lightbox" hidden>
+        <div class="lb-zone links" aria-hidden="true"></div>
+        <div class="lb-zone rechts" aria-hidden="true"></div>
+        <img id="lightbox-bild" alt="">
+        <div class="lightbox-zaehler" id="lightbox-zaehler"></div>
+    </div>
+
+    <script src="data/manifest.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+</html>

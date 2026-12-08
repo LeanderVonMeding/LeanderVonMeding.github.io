@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leander von Meding | Fotografie</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Farbschema früh festlegen, damit beim Laden nichts blinkt:
+         Lightmode ist Standard, eine gespeicherte Wahl gewinnt -->
+    <script>
+        (function () {
+            var gespeichert = null;
+            try { gespeichert = localStorage.getItem('thema'); } catch (e) {}
+            document.documentElement.dataset.thema = gespeichert === 'dunkel' ? 'dunkel' : 'hell';
+        })();
+    </script>
+</head>
+<body data-seite="landing">
+
+    <!-- Fixierte Kopfzeile, minimal -->
+    <header class="kopf">
+        <a class="logo" href="index.html">Leander<br>von Meding</a>
+    </header>
+
+    <!-- Intro-Slideshow, volle Bildschirmhöhe -->
+    <section class="hero">
+        <div class="slides" id="hero-slides"></div>
+        <div class="scroll-hinweis" aria-hidden="true"><span></span></div>
+    </section>
+
+    <main class="inhalt" id="inhalt">
+
+        <!-- Titel + kurzer Text, bevor das Contact Sheet kommt -->
+        <section class="text-block einleitung" id="einleitung"></section>
+
+        <!-- Contact Sheet: eine Kachel pro Projekt -->
+        <section class="contact-sheet" id="contact-sheet"></section>
+
+    </main>
+
+    <footer class="inhalt fuss">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+    </footer>
+
+    <!-- Lightbox (wird von main.js gefüllt und gesteuert):
+         links/rechts am Rand blättern, sonst schließt jeder Klick -->
+    <div id="lightbox" hidden>
+        <div class="lb-zone links" aria-hidden="true"></div>
+        <div class="lb-zone rechts" aria-hidden="true"></div>
+        <img id="lightbox-bild" alt="">
+        <div class="lightbox-zaehler" id="lightbox-zaehler"></div>
+    </div>
+
+    <script src="data/manifest.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+</html>

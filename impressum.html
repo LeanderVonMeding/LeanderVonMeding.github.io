@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressum | Leander von Meding</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Farbschema früh festlegen, damit beim Laden nichts blinkt:
+         Lightmode ist Standard, eine gespeicherte Wahl gewinnt -->
+    <script>
+        (function () {
+            var gespeichert = null;
+            try { gespeichert = localStorage.getItem('thema'); } catch (e) {}
+            document.documentElement.dataset.thema = gespeichert === 'dunkel' ? 'dunkel' : 'hell';
+        })();
+    </script>
+</head>
+<body data-seite="recht">
+
+    <header class="kopf">
+        <a class="logo" href="index.html">&larr; Leander<br>von Meding</a>
+    </header>
+
+    <main class="inhalt" id="inhalt">
+
+        <section class="text-block">
+            <h1>Impressum</h1>
+            <span class="meta">Angaben gemäß § 5 DDG</span>
+
+            <div class="recht-text">
+                <h2>Anbieter</h2>
+                <p>
+                    Leander von Meding<br>
+					Kirchhöfnerstraße 18<br>
+                    30453 Hannover<br>
+                    Deutschland
+                </p>
+                <p>
+                    E-Mail: <a href="mailto:vonmedingl@gmail.com">vonmedingl@gmail.com</a>
+                </p>
+
+                <h2>Urheberrecht</h2>
+                <p>
+                    Alle auf dieser Website gezeigten Fotografien und Texte unterliegen dem
+                    deutschen Urheberrecht. Vervielfältigung, Bearbeitung und Verbreitung
+                    bedürfen der schriftlichen Zustimmung des Anbieters.
+                </p>
+
+                <h2>Haftung für Inhalte</h2>
+                <p>
+                    Die Inhalte dieser Website wurden mit großer Sorgfalt erstellt. Für
+                    Richtigkeit, Vollständigkeit und Aktualität wird gleichwohl keine Gewähr
+                    übernommen.
+                </p>
+
+                <h2>Streitbeilegung</h2>
+                <p>
+                    Der Anbieter ist nicht verpflichtet und nicht bereit, an
+                    Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
+                    teilzunehmen.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="inhalt fuss">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+    </footer>
+
+    <script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutz | Leander von Meding</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!-- Farbschema früh festlegen, damit beim Laden nichts blinkt:
+         Lightmode ist Standard, eine gespeicherte Wahl gewinnt -->
+    <script>
+        (function () {
+            var gespeichert = null;
+            try { gespeichert = localStorage.getItem('thema'); } catch (e) {}
+            document.documentElement.dataset.thema = gespeichert === 'dunkel' ? 'dunkel' : 'hell';
+        })();
+    </script>
+</head>
+<body data-seite="recht">
+
+    <header class="kopf">
+        <a class="logo" href="index.html">&larr; Leander<br>von Meding</a>
+    </header>
+
+    <main class="inhalt" id="inhalt">
+
+        <section class="text-block">
+            <h1>Datenschutz</h1>
+            <span class="meta">Informationen zur Verarbeitung personenbezogener Daten</span>
+
+            <div class="recht-text">
+                <h2>1. Verantwortlicher</h2>
+                <p>
+                    Leander von Meding<br>
+                    Kirchhöfnerstraße 18<br>
+                    30453 Hannover<br>
+                    E-Mail: <a href="mailto:vonmedingl@gmail.com">vonmedingl@gmail.com</a>
+                </p>
+
+                <h2>2. Allgemeine Hinweise</h2>
+                <p>
+                    Diese Website verarbeitet personenbezogene Daten nur, soweit für die
+                    Bereitstellung einer funktionsfähigen Website und ihrer Inhalte
+                    erforderlich. Es findet keine Analyse des Nutzungsverhaltens und keine
+                    Profilbildung statt.
+                </p>
+
+                <h2>3. Hosting (GitHub Pages)</h2>
+                <p>
+                    Diese Website wird bei GitHub Pages gehostet, einem Dienst der
+                    GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco,
+                    Kalifornien 94107, USA. Beim Aufruf der Website werden durch den
+                    Hosting-Anbieter automatisch technische Zugriffsdaten verarbeitet
+                    (insbesondere IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene
+                    Seite, Browsertyp). Diese Daten sind technisch erforderlich, um die
+                    Website auszuliefern und ihre Sicherheit zu gewährleisten.
+                    Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
+                    an der Bereitstellung der Website). Es kommt dabei zu einer
+                    Übermittlung personenbezogener Daten in die USA. Diese Übermittlung
+                    ist durch den Angemessenheitsbeschluss der EU-Kommission zum
+                    EU-US Data Privacy Framework (DPF) gedeckt; GitHub Inc. ist in der
+                    offiziellen DPF-Liste des US-Handelsministeriums eingetragen und
+                    unterliegt damit den DPF-Grundsätzen. Weitere Informationen zur
+                    Datenverarbeitung durch GitHub finden Sie in der Datenschutzerklärung
+                    von GitHub:
+                    <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Allgemeine Datenschutzerklärung für GitHub</a>.
+                </p>
+
+                <h2>4. Schriften und externe Inhalte</h2>
+                <p>
+                    Die verwendete Schrift Manrope wird lokal von dieser Website
+                    ausgeliefert. Beim Aufruf der Website werden keine Inhalte von
+                    Drittanbietern wie Google nachgeladen; es finden keine externen
+                    Anfragen statt.
+                </p>
+
+                <h2>5. Keine Cookies, ein lokaler Speicher</h2>
+                <p>
+                    Diese Website setzt keine Cookies. Lediglich die gewählte
+                    Farbwelt (hell oder dunkel) wird lokal im Browser gespeichert
+                    (localStorage). Diese Angabe wird nicht an den Server übertragen und
+                    lässt sich jederzeit über die Browsereinstellungen löschen.
+                </p>
+
+                <h2>6. Ihre Rechte</h2>
+                <p>
+                    Sie haben gegenüber dem Verantwortlichen das Recht auf Auskunft
+                    (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17
+                    DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO),
+                    Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch gegen die
+                    Verarbeitung (Art. 21 DSGVO). Zudem besteht ein Beschwerderecht bei
+                    einer Datenschutz-Aufsichtsbehörde, zum Beispiel der
+                    Landesbeauftragten für den Datenschutz Ihres Bundeslandes.
+                </p>
+
+                <h2>7. Datensicherheit</h2>
+                <p>
+                    Die Website wird ausschließlich verschlüsselt über HTTPS ausgeliefert.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="inhalt fuss">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+    </footer>
+
+    <script src="assets/main.js"></script>
+</body>
+</html>

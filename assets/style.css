@@ -1,0 +1,693 @@
+/* ============================================================
+   Portfolio V3 – Lightmode
+   Später: Dark Mode über einen zweiten Variablen-Satz.
+   ============================================================ */
+
+/* Manrope lokal eingebunden: eine variable woff2-Datei deckt
+   alle Schriftgewichte (200–800) ab. Kein Google-CDN, damit
+   beim Seitenaufruf keine Verbindung zu Dritten entsteht. */
+@font-face {
+    font-family: 'Manrope';
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+    src: url('fonts/manrope.woff2') format('woff2');
+}
+
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --kachel-bg: #f0f0f0;
+    --rasterlinie: #f2f2f2;
+    --streifen-schleier: rgba(255, 255, 255, 0.35);
+    --lightbox-bg: rgba(248, 248, 248, 0.55);
+    --zaehler-farbe: #444444;
+    color-scheme: light;
+}
+
+/* Dark Mode: dunkles Anthrazit statt invertiertem Weiß.
+   Es werden nur die Variablen getauscht, die Website selbst
+   bleibt ein einziges Stylesheet. Das Attribut data-thema
+   setzt der Theme-Schalter (siehe main.js). */
+:root[data-thema="dunkel"] {
+    --bg: #1a1a1e;
+    --text: #ededeb;
+    --muted: #9a9aa0;
+    --kachel-bg: #232327;
+    --rasterlinie: #27272b;
+    --streifen-schleier: rgba(12, 12, 16, 0.35);
+    --lightbox-bg: rgba(14, 14, 16, 0.55);
+    --zaehler-farbe: #c8c8c6;
+    color-scheme: dark;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+/* -------------------------
+   Scrollleiste: dünne, schwebende Bar statt Streifen
+   Die native Leiste reserviert in Chrome auf Windows
+   dauerhaft eine Spalte am rechten Rand. Egal was man an
+   der Spur färbt, dahinter bleibt der weiße Streifen.
+   Deshalb wird die native Leiste komplett ausgeblendet
+   und main.js zeichnet einen schmalen Daumen über den
+   Inhalt, der nur beim Scrollen erscheint und sich auch
+   ziehen lässt.
+   ------------------------- */
+html {
+    scrollbar-width: none; /* Firefox: Leiste aus */
+}
+
+/* Chrome, Edge, Safari: Leiste aus */
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.scroll-daumen {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 12px; /* unsichtbare Greiffläche: 3x so breit wie die Bar nach links */
+    border-radius: 2px;
+    /* nur die rechten 3px sind sichtbar, der Rest ist transparent.
+       Der Schatten folgt der sichtbaren Form, nicht dem Kasten. */
+    background: linear-gradient(90deg,
+        transparent 6px,
+        #ffffff 6px,
+        #ffffff 9px,
+        transparent 9px);
+    mix-blend-mode: difference; /* lesbar über hellen und dunklen Flächen */
+    filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.5));
+    z-index: 70; /* über Kopfzeile (50), unter Lightbox (100) */
+    cursor: grab;
+    opacity: 0;
+    transform: translateY(0);
+    transition: opacity 0.45s ease;
+    pointer-events: none; /* greifbar erst auf scrollbaren Seiten */
+    will-change: transform, opacity;
+}
+
+/* Greiffläche aktiv, sobald die Seite scrollbar ist */
+.scroll-daumen.aktiv {
+    pointer-events: auto;
+}
+
+/* sichtbar: kurz nach dem Scrollen, beim Hovern der
+   Greiffläche und beim Ziehen */
+.scroll-daumen.sichtbar,
+.scroll-daumen.aktiv:hover,
+.scroll-daumen.gezogen {
+    opacity: 0.95;
+}
+
+.scroll-daumen.gezogen {
+    cursor: grabbing;
+}
+
+/* -------------------------
+   Kopfzeile
+   ------------------------- */
+.kopf {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 2rem 3rem;
+    z-index: 50;
+    pointer-events: none; /* nur das Logo ist klickbar */
+}
+
+.kopf .logo {
+    pointer-events: auto;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    line-height: 1.3; /* zweizeilig: "Leander" / "von Meding" */
+    /* Weicher, dunkler Schatten: hält das weiße Logo auch auf
+       hellen Bildern lesbar (wie beim Scroll-Hinweis). Der alte
+       difference-Trick wirkte nie: Die fixierte Kopfzeile bildet
+       einen eigenen Stapel-Kontext und trennt das Mischen vom
+       Bild, das Logo war also in Wirklichkeit immer hellgrau. */
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.55),
+        0 2px 10px rgba(0, 0, 0, 0.45),
+        0 6px 22px rgba(0, 0, 0, 0.35);
+}
+
+/* -------------------------
+   Hero: Intro-Slideshow
+   ------------------------- */
+.hero {
+    position: relative;
+    z-index: 0; /* eigener Stapel-Kontext: Slides können nie über Kopfzeile/Lightbox wachsen */
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: var(--kachel-bg);
+}
+
+.slides {
+    position: absolute;
+    inset: 0;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    will-change: transform;
+}
+
+/* Unsichtbare Klickzonen zum manuellen Blättern in der Slideshow */
+.nav-zone {
+    position: absolute;
+    top: 0;
+    width: 18%;
+    height: 100%;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.nav-links { left: 0; }
+.nav-rechts { right: 0; }
+
+/* dezenter Scroll-Hinweis: eine dünne Linie, die nach unten läuft */
+.scroll-hinweis {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 56px;
+    z-index: 5; /* über den Bildebenen (z 1-3), unter den Klickzonen (z 10) */
+    transition: opacity 0.5s ease;
+}
+
+/* Nach dem ersten Runterscrollen wird der Hinweis nicht mehr gebraucht */
+.scroll-hinweis.versteckt {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.scroll-hinweis span {
+    display: block;
+    width: 1px;
+    height: 100%;
+    background: #ffffff;
+    mix-blend-mode: difference;
+    /* weicher Schatten, damit die Linie auch auf hellen Bildern sichtbar bleibt */
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.55)) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
+    /* linear = gleichmäßige Drehung, wie ein Streifen auf einer Trommel */
+    animation: hinunter 2.4s linear infinite;
+}
+
+/* Streifen wickelt sich mit konstanter Geschwindigkeit ab und auf
+   (wie auf einem liegenden, sich drehenden Zylinder) */
+@keyframes hinunter {
+    0%   { transform: scaleY(0); transform-origin: top; }
+    26%  { transform: scaleY(1); transform-origin: top; }
+    27%  { transform: scaleY(1); transform-origin: bottom; }
+    52%  { transform: scaleY(0); transform-origin: bottom; }
+    100% { transform: scaleY(0); }
+}
+
+/* -------------------------
+   Globaler Inhaltsbereich
+   Padding reagiert aufs Seitenverhältnis (wie in Legacy-V2)
+   ------------------------- */
+.inhalt {
+    padding: 0 10vw;
+}
+
+@media (max-aspect-ratio: 1/1) {
+    .inhalt { padding: 0 5vw; }
+}
+@media (max-aspect-ratio: 9/16) {
+    .inhalt { padding: 0; }
+}
+
+.text-block {
+    margin-left: 12.5%;
+    width: 62.5%;
+    margin-top: 16vh;
+    margin-bottom: 12vh;
+}
+
+@media (max-aspect-ratio: 1/1) {
+    .text-block { margin-left: 5vw; width: 90%; }
+}
+
+.text-block h1 {
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.text-block .meta {
+    display: block;
+    font-weight: 200;
+    font-size: 1rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.text-block p {
+    font-weight: 400;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: justify;
+    hyphens: auto; /* deutsche Silbentrennung, weil lang="de" gesetzt ist */
+}
+
+/* -------------------------
+   Contact Sheet
+   ------------------------- */
+.contact-sheet {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+    margin-bottom: 16vh;
+    align-items: stretch; /* alle Karten einer Zeile teilen die Höhe des höchsten Bildes */
+}
+
+@media (max-aspect-ratio: 1/1) {
+    .contact-sheet {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+}
+@media (max-aspect-ratio: 9/16) {
+    .contact-sheet { grid-template-columns: 1fr; }
+}
+
+/* -------------------------
+   Rasterlinien hinter dem Blatt
+   Sehr hellgraue Linien auf den Achsen des Bildrasters:
+   oben und unten von jeder Zeile, laufend über die gesamte
+   Bildschirmbreite. Die Ebene liegt hinter allen Kacheln,
+   sichtbar ist sie nur, wo kein Bild liegt. Positionen setzt
+   das JS (baueRasterlinien) aus dem tatsächlichen Grid-Layout.
+   ------------------------- */
+.raster-linien {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0; /* die Linien-Kinder tragen ihre eigene Größe */
+    z-index: -1; /* hinter allen Kacheln */
+    pointer-events: none;
+}
+
+.raster-linien div {
+    position: absolute;
+    background: var(--rasterlinie);
+}
+
+.raster-linien .linie-waagerecht {
+    left: 0;
+    right: 0;
+    height: 1px;
+}
+
+.karte {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    min-width: 0; /* Grid-Spalte darf nicht auf Bildstreifen-Breite wachsen */
+    position: relative;
+}
+
+.karte-bild {
+    position: relative;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--kachel-bg);
+    transition: transform 0.35s ease, background-color 0.35s ease;
+    cursor: pointer;
+    flex: 1 1 auto; /* wächst mit, wenn die Karte auf Zeilenhöhe gestreckt wird */
+}
+
+.karte:hover .karte-bild {
+    transform: scale(1.035);
+    z-index: 2;
+}
+
+.karte-bild img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mini-Slideshow innerhalb der Kachel (Hover), schneller Crossfade */
+.karte-bild img.mini {
+    opacity: 0;
+    transition: opacity 0.55s ease;
+}
+
+.karte-bild img.mini.aktiv {
+    opacity: 1;
+}
+
+/* Beschriftung unter der Kachel (Contact-Sheet-Nummerierung-Feeling) */
+.karte-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.6rem;
+    font-weight: 200;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+/* -------------------------
+   Hochkant-Bilder im Contact Sheet (Filmstreifen):
+   Kopien und mittleres Bild füllen die volle Kachelhöhe, die
+   äußeren Kopien werden an den Rändern beschnitten. Über den
+   Kopien liegt eine halbtransparente weiße Fläche. Das mittlere
+   Bild liegt als eigene Ebene über der Kachel und wächst beim
+   Hover über den Kachelrand hinaus.
+   ------------------------- */
+.karte-bild.streifen {
+    overflow: hidden;
+}
+
+/* Schleier über der Kopienebene (35% Deckkraft, Farbe je Thema) */
+.karte-bild.streifen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--streifen-schleier);
+    pointer-events: none;
+}
+
+/* Kopien: Breite, Höhe und Mittelpunkt (left) kommen inline aus
+   dem JS, vertikal zentriert; der Rahmen beschneidet oben/unten */
+.karte-bild.streifen img.kopie {
+    inset: auto;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Focus-Bild: eigener Clip-Rahmen in Kachelgröße darüber.
+   Beim Hover wird der RAHMEN samt Inhalt gemeinsam skaliert:
+   der beschnittene Ausschnitt wächst über die Kachel hinaus,
+   ohne mehr vom Bild zu zeigen (keine Enthüllung). */
+.mitte-clip {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 2; /* dauerhaft über dem Kopien-Rahmen */
+    pointer-events: none; /* Klicks gehen an die Kachel darunter */
+    transition: transform 0.35s ease;
+}
+
+.mitte-clip img.mitte {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Beim Hover wächst NUR der Focus-Ausschnitt, die Kachel selbst nicht */
+.karte:hover .karte-bild.streifen {
+    transform: none;
+}
+
+.karte:hover .mitte-clip {
+    transform: scale(1.05);
+    z-index: 3; /* über dem auf Hover gehobenen Kopien-Rahmen */
+}
+
+.karte:hover {
+    z-index: 3; /* hovered Kachel (und ihr Focus-Bild) liegen oben */
+}
+
+/* -------------------------
+   Honorable Mentions
+   ------------------------- */
+.hm-titel {
+    font-weight: 200;
+    font-size: 1rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.hm-block {
+    display: none;
+}
+
+.hm-block.sichtbar {
+    display: block;
+}
+
+/* -------------------------
+   Fußzeile (Impressum/Datenschutz-Links)
+   ------------------------- */
+.fuss {
+    display: flex;
+    gap: 1.5rem;
+    padding-bottom: 3.5rem;
+    font-weight: 200;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.fuss a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.fuss a:hover {
+    text-decoration: underline;
+}
+
+/* -------------------------
+   Impressum & Datenschutz (Textseiten)
+   ------------------------- */
+.recht-text h2 {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin: 2.5rem 0 0.75rem;
+}
+
+.recht-text p {
+    margin-bottom: 0.9rem;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.recht-text a {
+    color: inherit;
+}
+
+/* Platzhalter deutlich markieren (vor dem Livegang ersetzen) */
+.recht-text .platzhalter {
+    color: inherit;
+    background: rgba(128, 128, 128, 0.18);
+    padding: 0 0.2em;
+    border-radius: 2px;
+}
+
+.recht-text .vorlage-hinweis {
+    margin-top: 3rem;
+    padding: 1rem 1.25rem;
+    border: 1px dashed var(--muted);
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* -------------------------
+   Lightbox
+   Hintergrund: blurred + leicht ausgegraut
+   ------------------------- */
+#lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--lightbox-bg);
+    backdrop-filter: blur(16px) grayscale(0.45);
+    -webkit-backdrop-filter: blur(16px) grayscale(0.45);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+#lightbox.offen {
+    opacity: 1;
+}
+
+#lightbox[hidden] {
+    display: none;
+}
+
+#lightbox img {
+    max-width: 93vw;
+    max-height: 95vh;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+    pointer-events: none; /* Klicks durchs Bild schließen die Lightbox */
+}
+
+/* Klickzonen an den Seitenrändern: links zurück, rechts vor.
+   Ein Klick überall sonst (auch auf das Bild) schließt. */
+.lb-zone {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    width: 20%;
+    cursor: pointer;
+}
+
+.lb-zone.links { left: 0; }
+.lb-zone.rechts { right: 0; }
+
+.lightbox-zaehler {
+    position: absolute;
+    bottom: 2rem;
+    right: 2.5rem;
+    font-weight: 200;
+    font-size: 0.85rem;
+    color: var(--zaehler-farbe);
+}
+
+/* -------------------------
+   Theme-Schalter (unten rechts)
+   Kleiner Kippschalter. Er erscheint erst, wenn der Hero
+   weit genug durchgescrollt ist, damit er die Slideshow
+   nicht stört, und begleitet dann das Contact Sheet.
+   ------------------------- */
+.thema-schalter {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 60;
+    width: 48px;
+    height: 26px;
+    padding: 0;
+    border: 1px solid var(--muted);
+    border-radius: 13px;
+    background: transparent;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, border-color 0.35s ease;
+}
+
+.thema-schalter.sichtbar {
+    opacity: 0.5; /* halbtransparent im Ruhezustand */
+    pointer-events: auto;
+}
+
+/* beim Hovern in voller Stärke, damit man ihn nicht verliert */
+.thema-schalter.sichtbar:hover,
+.thema-schalter.sichtbar:focus-visible {
+    opacity: 1;
+}
+
+.thema-schalter .knopf {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--muted);
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+/* im Dark Mode rutscht der Knopf nach rechts */
+:root[data-thema="dunkel"] .thema-schalter .knopf {
+    transform: translateX(22px);
+    background: var(--text);
+}
+
+/* -------------------------
+   Projekt-Navigation (unten Mitte, Projektseiten)
+   Der gefüllte Kreis markiert das aktuelle Projekt, die
+   kleineren Punkte links und rechts springen zum vorherigen
+   bzw. nächsten Projekt. Stil wie der Theme-Schalter:
+   halbtransparent in Ruhe, voll bei Hover.
+   ------------------------- */
+.projekt-navi {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 24px;
+    z-index: 60;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.projekt-navi.sichtbar {
+    opacity: 0.5;
+    pointer-events: auto;
+}
+
+.projekt-navi:hover,
+.projekt-navi:focus-within {
+    opacity: 1;
+}
+
+.projekt-navi .punkt {
+    position: absolute;
+    top: 50%;
+    border-radius: 50%;
+}
+
+/* gefüllter Kreis in der Mitte: aktuelles Projekt */
+.projekt-navi .punkt.aktuell {
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    transform: translate(-50%, -50%);
+    background: var(--text);
+}
+
+/* kleinere Punkte mit Umriss wie beim Theme-Schalter */
+.projekt-navi .punkt.links,
+.projekt-navi .punkt.rechts {
+    width: 9px;
+    height: 9px;
+    transform: translate(-50%, -50%);
+    border: 1px solid var(--muted);
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.projekt-navi .punkt.links { left: calc(50% - 26px); }
+.projekt-navi .punkt.rechts { left: calc(50% + 26px); }
+
+.projekt-navi .punkt.links:hover,
+.projekt-navi .punkt.rechts:hover {
+    background: var(--muted);
+    transform: translate(-50%, -50%) scale(1.2);
+}

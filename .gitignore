@@ -1,0 +1,24 @@
+# Veröffentlicht wird nur die fertige Website:
+# HTML, assets/ (CSS, JS, Schrift), data/ (Manifest) und
+# bilder-cache/ (fertige Bildstufen). Alles andere bleibt lokal.
+# Wichtig: Fuehrende Schraegstriche! "/projekte/" trifft NUR den
+# Hauptordner, "projekte/" haette auch bilder-cache/projekte/
+# ausgeschlossen und die Website ohne Bilder veroeffentlicht.
+
+# Originale: bleiben privat, das Manifest zeigt auf bilder-cache/
+/projekte/
+
+# Build-Werkzeuge gehoeren nicht zur Website
+/manifest-erzeugen.mjs
+/manifest-erzeugen.bat
+/website-ueberwachen.bat
+node_modules/
+/package.json
+/package-lock.json
+
+# Alte Version
+/Legacy-V2/
+
+# Altes, unvollstaendig geloeschtes Git-Verzeichnis (Rest mit alter History,
+# enthaelt die alten Bild-Commits). Beim naechsten Neustart loeschen.
+/.git_alt/
