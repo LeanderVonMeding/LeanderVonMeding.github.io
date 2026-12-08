@@ -68,14 +68,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-12-04 Baustellenbilder No5/261202-1-LER67523.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__800.webp",
-                    "m": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "261202-10-LER67992.jpg",
-                    "original": "projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-2-LER67642__800.webp",
                     "m": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-2-LER67642__2560.webp",
                     "b": 3840,
@@ -98,6 +90,14 @@ window.PORTFOLIO = {
                     "h": 2156,
                     "name": "261202-4-LER67807.jpg",
                     "original": "projekte/2026-12-04 Baustellenbilder No5/261202-4-LER67807.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-5-LER67780__800.webp",
+                    "m": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-5-LER67780__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261202-5-LER67780.jpg",
+                    "original": "projekte/2026-12-04 Baustellenbilder No5/261202-5-LER67780.jpg"
                 }
             ],
             "bilder": [
@@ -108,14 +108,6 @@ window.PORTFOLIO = {
                     "h": 2156,
                     "name": "261202-1-LER67523.jpg",
                     "original": "projekte/2026-12-04 Baustellenbilder No5/261202-1-LER67523.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__800.webp",
-                    "m": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "261202-10-LER67992.jpg",
-                    "original": "projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-2-LER67642__800.webp",
@@ -180,6 +172,14 @@ window.PORTFOLIO = {
                     "h": 2156,
                     "name": "261202-9-LER67945.jpg",
                     "original": "projekte/2026-12-04 Baustellenbilder No5/261202-9-LER67945.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__800.webp",
+                    "m": "bilder-cache/projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261202-10-LER67992.jpg",
+                    "original": "projekte/2026-12-04 Baustellenbilder No5/261202-10-LER67992.jpg"
                 }
             ],
             "hm": [
@@ -265,32 +265,8 @@ window.PORTFOLIO = {
             "text": "",
             "ordner": "projekte/2026-10-28 Baustellenbilder No4.1",
             "format": "16/9",
-            "cover": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__800.webp",
+            "cover": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-1-P1290957__800.webp",
             "slideshow": [
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__2560.webp",
-                    "b": 3840,
-                    "h": 2160,
-                    "name": "260121-8-P1270032.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__2560.webp",
-                    "b": 3840,
-                    "h": 2160,
-                    "name": "260715-5-P1280779.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "261012-4-LER60711.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711.jpg"
-                },
                 {
                     "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-1-P1290957__800.webp",
                     "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-1-P1290957__2560.webp",
@@ -306,34 +282,34 @@ window.PORTFOLIO = {
                     "h": 2160,
                     "name": "261020-2-P1290996.jpg",
                     "original": "projekte/2026-10-28 Baustellenbilder No4.1/261020-2-P1290996.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "261028-3-P1300006.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261012-4-LER60711.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260715-5-P1280779.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779.jpg"
                 }
             ],
             "bilder": [
                 {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__2560.webp",
-                    "b": 3840,
-                    "h": 2160,
-                    "name": "260121-8-P1270032.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__2560.webp",
-                    "b": 3840,
-                    "h": 2160,
-                    "name": "260715-5-P1280779.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "261012-4-LER60711.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-1-P1290957__800.webp",
                     "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-1-P1290957__2560.webp",
                     "b": 3840,
@@ -348,6 +324,30 @@ window.PORTFOLIO = {
                     "h": 2160,
                     "name": "261020-2-P1290996.jpg",
                     "original": "projekte/2026-10-28 Baustellenbilder No4.1/261020-2-P1290996.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "261028-3-P1300006.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261012-4-LER60711.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261012-4-LER60711.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260715-5-P1280779.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260715-5-P1280779.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261020-6-P1290964__800.webp",
@@ -366,23 +366,15 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-10-28 Baustellenbilder No4.1/261020-7-P1290984.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006__2560.webp",
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032__2560.webp",
                     "b": 3840,
                     "h": 2160,
-                    "name": "261028-3-P1300006.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/261028-3-P1300006.jpg"
+                    "name": "260121-8-P1270032.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/260121-8-P1270032.jpg"
                 }
             ],
             "hm": [
-                {
-                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761__800.webp",
-                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761__2560.webp",
-                    "b": 3840,
-                    "h": 2160,
-                    "name": "260715-10-P1280761.jpg",
-                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761.jpg"
-                },
                 {
                     "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-9-P1280761__800.webp",
                     "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-9-P1280761__2560.webp",
@@ -390,6 +382,14 @@ window.PORTFOLIO = {
                     "h": 2143,
                     "name": "260715-9-P1280761.jpg",
                     "original": "projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-9-P1280761.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260715-10-P1280761.jpg",
+                    "original": "projekte/2026-10-28 Baustellenbilder No4.1/HM/260715-10-P1280761.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No4.1/HM/261012-13-LER60720__800.webp",
@@ -417,8 +417,24 @@ window.PORTFOLIO = {
             "text": "",
             "ordner": "projekte/2025-12-02 Baustellenbilder No2",
             "format": "16/9",
-            "cover": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-3-4O2A2465-2__800.webp",
+            "cover": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
             "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__2560.webp",
+                    "b": 4285,
+                    "h": 2410,
+                    "name": "20251202-1-P1250185.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__2560.webp",
+                    "b": 4038,
+                    "h": 2271,
+                    "name": "20251202-2-P1250231.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231.png"
+                },
                 {
                     "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-3-4O2A2465-2__800.webp",
                     "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-3-4O2A2465-2__2560.webp",
@@ -442,26 +458,26 @@ window.PORTFOLIO = {
                     "h": 838,
                     "name": "20251128-5-4O2A2478-2.png",
                     "original": "projekte/2025-12-02 Baustellenbilder No2/20251128-5-4O2A2478-2.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-6-4O2A2471__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-6-4O2A2471__2560.webp",
-                    "b": 5472,
-                    "h": 3072,
-                    "name": "20251128-6-4O2A2471.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251128-6-4O2A2471.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-9-4O2A2413__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-9-4O2A2413__2560.webp",
-                    "b": 3502,
-                    "h": 5253,
-                    "name": "20251128-9-4O2A2413.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251128-9-4O2A2413.png"
                 }
             ],
             "bilder": [
                 {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__2560.webp",
+                    "b": 4285,
+                    "h": 2410,
+                    "name": "20251202-1-P1250185.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__2560.webp",
+                    "b": 4038,
+                    "h": 2271,
+                    "name": "20251202-2-P1250231.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231.png"
+                },
+                {
                     "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-3-4O2A2465-2__800.webp",
                     "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-3-4O2A2465-2__2560.webp",
                     "b": 3563,
@@ -492,6 +508,22 @@ window.PORTFOLIO = {
                     "h": 3072,
                     "name": "20251128-6-4O2A2471.png",
                     "original": "projekte/2025-12-02 Baustellenbilder No2/20251128-6-4O2A2471.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163__2560.webp",
+                    "b": 2583,
+                    "h": 4592,
+                    "name": "20251202-7-P1250163.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2__800.webp",
+                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2__2560.webp",
+                    "b": 1940,
+                    "h": 3448,
+                    "name": "20251202-8-P1250231-2.png",
+                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2.png"
                 },
                 {
                     "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251128-9-4O2A2413__800.webp",
@@ -516,38 +548,6 @@ window.PORTFOLIO = {
                     "h": 5472,
                     "name": "20251128-11-4O2A2478.png",
                     "original": "projekte/2025-12-02 Baustellenbilder No2/20251128-11-4O2A2478.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__2560.webp",
-                    "b": 4285,
-                    "h": 2410,
-                    "name": "20251202-1-P1250185.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231__2560.webp",
-                    "b": 4038,
-                    "h": 2271,
-                    "name": "20251202-2-P1250231.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-2-P1250231.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163__2560.webp",
-                    "b": 2583,
-                    "h": 4592,
-                    "name": "20251202-7-P1250163.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-7-P1250163.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2__800.webp",
-                    "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2__2560.webp",
-                    "b": 1940,
-                    "h": 3448,
-                    "name": "20251202-8-P1250231-2.png",
-                    "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-8-P1250231-2.png"
                 }
             ],
             "hm": [
@@ -601,7 +601,7 @@ window.PORTFOLIO = {
             "text": "Die Leibniz Universität Hannover, Abteilung Landschaft und Umwelt hat in ihrer Fakultät einen neuen Raum der Ruhe geschaffen, der Studierenden dabei helfen soll zwischen Worksessions abschalten zu können. Zudem schafft er Raum zum spielen für die kleinen und Möglichkeiten zum Wickeln.",
             "ordner": "projekte/2025-10-20 LaUm Raum der Ruhe",
             "format": "16/9",
-            "cover": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154__800.webp",
+            "cover": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253__800.webp",
             "slideshow": [
                 {
                     "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253__800.webp",
@@ -612,22 +612,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__800.webp",
-                    "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__2560.webp",
-                    "b": 5472,
-                    "h": 3072,
-                    "name": "20251020-5-54O2A2334.jpg",
-                    "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154__800.webp",
-                    "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154__2560.webp",
-                    "b": 5472,
-                    "h": 3072,
-                    "name": "20251020-7-4O2A2154.jpg",
-                    "original": "projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174__800.webp",
                     "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174__2560.webp",
                     "b": 5472,
@@ -636,12 +620,28 @@ window.PORTFOLIO = {
                     "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174.jpg"
                 },
                 {
+                    "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-3-4O2A2217__800.webp",
+                    "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-3-4O2A2217__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20251020-3-4O2A2217.jpg",
+                    "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-3-4O2A2217.jpg"
+                },
+                {
                     "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227__800.webp",
                     "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227__2560.webp",
                     "b": 5428,
                     "h": 3047,
                     "name": "20251020-4-4O2A2227.jpg",
                     "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__800.webp",
+                    "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20251020-5-54O2A2334.jpg",
+                    "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334.jpg"
                 }
             ],
             "bilder": [
