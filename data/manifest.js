@@ -7,6 +7,14 @@ window.PORTFOLIO = {
         "text": "Platzhalter für einen kurzen Text über dich und deine Fotografie. Kann hier mehrzeilig geschrieben werden.",
         "slideshow": [
             {
+                "k": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/260427-1-UNZS6602__800.webp",
+                "m": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/260427-1-UNZS6602__2560.webp",
+                "b": 3840,
+                "h": 2156,
+                "name": "260427-1-UNZS6602.jpg",
+                "original": "projekte/2026-04-27 Baustellenbilder No5/260427-1-UNZS6602.jpg"
+            },
+            {
                 "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253__800.webp",
                 "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253__2560.webp",
                 "b": 5268,
@@ -15,36 +23,28 @@ window.PORTFOLIO = {
                 "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-1-4O2A2253.jpg"
             },
             {
-                "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__800.webp",
-                "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334__2560.webp",
-                "b": 5472,
-                "h": 3072,
-                "name": "20251020-5-54O2A2334.jpg",
-                "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-5-54O2A2334.jpg"
+                "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261012-4-LER60711__800.webp",
+                "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261012-4-LER60711__2560.webp",
+                "b": 3840,
+                "h": 2156,
+                "name": "261012-4-LER60711.jpg",
+                "original": "projekte/2026-10-28 Baustellenbilder No6/261012-4-LER60711.jpg"
             },
             {
-                "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154__800.webp",
-                "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154__2560.webp",
-                "b": 5472,
-                "h": 3072,
-                "name": "20251020-7-4O2A2154.jpg",
-                "original": "projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-7-4O2A2154.jpg"
+                "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
+                "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__2560.webp",
+                "b": 4285,
+                "h": 2410,
+                "name": "20251202-1-P1250185.png",
+                "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185.png"
             },
             {
-                "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174__800.webp",
-                "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174__2560.webp",
-                "b": 5472,
-                "h": 3648,
-                "name": "20251020-2-4O2A2174.jpg",
-                "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-2-4O2A2174.jpg"
-            },
-            {
-                "k": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227__800.webp",
-                "m": "bilder-cache/projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227__2560.webp",
-                "b": 5428,
-                "h": 3047,
-                "name": "20251020-4-4O2A2227.jpg",
-                "original": "projekte/2025-10-20 LaUm Raum der Ruhe/20251020-4-4O2A2227.jpg"
+                "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996__800.webp",
+                "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996__2560.webp",
+                "b": 3840,
+                "h": 2160,
+                "name": "261020-2-P1290996.jpg",
+                "original": "projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996.jpg"
             }
         ]
     },
