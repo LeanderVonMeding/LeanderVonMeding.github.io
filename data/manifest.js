@@ -4,7 +4,7 @@ window.PORTFOLIO = {
     "landing": {
         "titel": "Leander von Meding",
         "untertitel": "Fotograf für Veranstaltungen und Architektur",
-        "text": "Platzhalter für einen kurzen Text über dich und deine Fotografie. Kann hier mehrzeilig geschrieben werden.",
+        "text": "Veranstaltungen, Geschehen, Architektur. Mit kreativer Vision die wichtigsten Momente im richtigen Licht einfangen. Ich bin Leander und erzähle seit nun vier Jahren rund um Hannover Geschichten durch Fotografien.",
         "slideshow": [
             {
                 "k": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/260427-1-UNZS6602__800.webp",
@@ -31,20 +31,20 @@ window.PORTFOLIO = {
                 "original": "projekte/2026-10-28 Baustellenbilder No6/261012-4-LER60711.jpg"
             },
             {
-                "k": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__800.webp",
-                "m": "bilder-cache/projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185__2560.webp",
-                "b": 4285,
-                "h": 2410,
-                "name": "20251202-1-P1250185.png",
-                "original": "projekte/2025-12-02 Baustellenbilder No2/20251202-1-P1250185.png"
+                "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__800.webp",
+                "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__2560.webp",
+                "b": 4131,
+                "h": 2675,
+                "name": "20220815-1-_MG_2302-HDR.png",
+                "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR.png"
             },
             {
-                "k": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996__800.webp",
-                "m": "bilder-cache/projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996__2560.webp",
+                "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__800.webp",
+                "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__2560.webp",
                 "b": 3840,
-                "h": 2160,
-                "name": "261020-2-P1290996.jpg",
-                "original": "projekte/2026-10-28 Baustellenbilder No6/261020-2-P1290996.jpg"
+                "h": 2560,
+                "name": "260610-1-UNZS3812.jpg",
+                "original": "projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812.jpg"
             }
         ]
     },
@@ -2978,6 +2978,332 @@ window.PORTFOLIO = {
                 }
             ],
             "hm": []
+        },
+        {
+            "slug": "2023-05-11 Arne Jacobsen Foyer",
+            "titel": "Arne Jacobsen Foyer",
+            "datum": "2023-05-11",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2023-05-11 Arne Jacobsen Foyer",
+            "format": "3/2",
+            "cover": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__2560.webp",
+                    "b": 1080,
+                    "h": 786,
+                    "name": "20230511-1-DSC00628-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20230511-2-DSC00561-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__2560.webp",
+                    "b": 1080,
+                    "h": 720,
+                    "name": "20230511-3-DSC00418.png",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__2560.webp",
+                    "b": 1080,
+                    "h": 720,
+                    "name": "20230511-4-DSC00457-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20230511-5-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__2560.webp",
+                    "b": 1080,
+                    "h": 786,
+                    "name": "20230511-1-DSC00628-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20230511-2-DSC00561-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__2560.webp",
+                    "b": 1080,
+                    "h": 720,
+                    "name": "20230511-3-DSC00418.png",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__2560.webp",
+                    "b": 1080,
+                    "h": 720,
+                    "name": "20230511-4-DSC00457-HDR.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20230511-5-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489.jpg"
+                }
+            ],
+            "hm": []
+        },
+        {
+            "slug": "2022-08-15 Toblerone Limmerstraße",
+            "titel": "Toblerone Limmerstraße",
+            "datum": "2022-08-15",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2022-08-15 Toblerone Limmerstraße",
+            "format": "3/2",
+            "cover": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__2560.webp",
+                    "b": 4131,
+                    "h": 2675,
+                    "name": "20220815-1-_MG_2302-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029__2560.webp",
+                    "b": 2943,
+                    "h": 4323,
+                    "name": "20220815-2-_MG_1029.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__2560.webp",
+                    "b": 2128,
+                    "h": 2576,
+                    "name": "20220815-3-_MG_2089-Pano-HDR-2.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR__2560.webp",
+                    "b": 3880,
+                    "h": 3744,
+                    "name": "20220815-4-_MG_2136-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR__2560.webp",
+                    "b": 3295,
+                    "h": 3744,
+                    "name": "20220815-5-_MG_2141-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR.png"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR__2560.webp",
+                    "b": 4131,
+                    "h": 2675,
+                    "name": "20220815-1-_MG_2302-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-1-_MG_2302-HDR.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029__2560.webp",
+                    "b": 2943,
+                    "h": 4323,
+                    "name": "20220815-2-_MG_1029.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__2560.webp",
+                    "b": 2128,
+                    "h": 2576,
+                    "name": "20220815-3-_MG_2089-Pano-HDR-2.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR__2560.webp",
+                    "b": 3880,
+                    "h": 3744,
+                    "name": "20220815-4-_MG_2136-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR__800.webp",
+                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR__2560.webp",
+                    "b": 3295,
+                    "h": 3744,
+                    "name": "20220815-5-_MG_2141-HDR.png",
+                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-5-_MG_2141-HDR.png"
+                }
+            ],
+            "hm": []
+        },
+        {
+            "slug": "2022-06-23 NordLB",
+            "titel": "NordLB",
+            "datum": "2022-06-23",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2022-06-23 NordLB",
+            "format": "3/2",
+            "cover": "bilder-cache/projekte/2022-06-23 NordLB/220623-1-_MG_9542__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-1-_MG_9542__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-1-_MG_9542__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "220623-1-_MG_9542.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-1-_MG_9542.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-2-_MG_9470.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-2-_MG_9470.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-3-_MG_9477.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-3-_MG_9477.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__2560.webp",
+                    "b": 2808,
+                    "h": 3744,
+                    "name": "220623-4-_MG_9483.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-4-_MG_9483.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-5-_MG_9498.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-5-_MG_9498.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-1-_MG_9542__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-1-_MG_9542__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "220623-1-_MG_9542.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-1-_MG_9542.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-2-_MG_9470.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-2-_MG_9470.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-3-_MG_9477.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-3-_MG_9477.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__2560.webp",
+                    "b": 2808,
+                    "h": 3744,
+                    "name": "220623-4-_MG_9483.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-4-_MG_9483.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-5-_MG_9498.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-5-_MG_9498.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-6-_MG_9505__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-6-_MG_9505__2560.webp",
+                    "b": 2808,
+                    "h": 3744,
+                    "name": "220623-6-_MG_9505.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-6-_MG_9505.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-7-_MG_9514__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-7-_MG_9514__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "220623-7-_MG_9514.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-7-_MG_9514.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-8-_MG_9501__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-8-_MG_9501__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-8-_MG_9501.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-8-_MG_9501.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-9-_MG_9567__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-9-_MG_9567__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-9-_MG_9567.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-9-_MG_9567.jpg"
+                }
+            ],
+            "hm": [
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/HM/220623-2-_MG_9470__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/HM/220623-2-_MG_9470__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "220623-2-_MG_9470.jpg",
+                    "original": "projekte/2022-06-23 NordLB/HM/220623-2-_MG_9470.jpg"
+                }
+            ]
         }
     ]
 };
