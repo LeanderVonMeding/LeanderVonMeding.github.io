@@ -3304,6 +3304,517 @@ window.PORTFOLIO = {
                     "original": "projekte/2022-06-23 NordLB/HM/220623-2-_MG_9470.jpg"
                 }
             ]
+        },
+        {
+            "slug": "2022-01-01 Architekturfotografie",
+            "titel": "Architekturfotografie",
+            "datum": "2022-01-01",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2022-01-01 Architekturfotografie",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-1-Architekturfotografie.jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-2-Architekturfotografie (2).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3)__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-3-Architekturfotografie (3).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-4-Architekturfotografie (4).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-5-Architekturfotografie (5).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5).jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-1-Architekturfotografie.jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-1-Architekturfotografie.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-2-Architekturfotografie (2).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-2-Architekturfotografie (2).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3)__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-3-Architekturfotografie (3).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-3-Architekturfotografie (3).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-4-Architekturfotografie (4).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-4-Architekturfotografie (4).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5)__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "20220101-5-Architekturfotografie (5).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-5-Architekturfotografie (5).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-6-Architekturfotografie (37)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-6-Architekturfotografie (37)__2560.webp",
+                    "b": 1080,
+                    "h": 786,
+                    "name": "20220101-6-Architekturfotografie (37).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-6-Architekturfotografie (37).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-7-Architekturfotografie (38)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-7-Architekturfotografie (38)__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20220101-7-Architekturfotografie (38).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-7-Architekturfotografie (38).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-8-Architekturfotografie (39)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-8-Architekturfotografie (39)__2560.webp",
+                    "b": 720,
+                    "h": 1080,
+                    "name": "20220101-8-Architekturfotografie (39).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-8-Architekturfotografie (39).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-9-Architekturfotografie (6)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-9-Architekturfotografie (6)__2560.webp",
+                    "b": 1080,
+                    "h": 720,
+                    "name": "20220101-9-Architekturfotografie (6).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-9-Architekturfotografie (6).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-10-Architekturfotografie__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-10-Architekturfotografie__2560.webp",
+                    "b": 4131,
+                    "h": 2675,
+                    "name": "20220101-10-Architekturfotografie.png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-10-Architekturfotografie.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-11-Architekturfotografie (2)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-11-Architekturfotografie (2)__2560.webp",
+                    "b": 2943,
+                    "h": 4323,
+                    "name": "20220101-11-Architekturfotografie (2).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-11-Architekturfotografie (2).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-12-Architekturfotografie (3)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-12-Architekturfotografie (3)__2560.webp",
+                    "b": 2128,
+                    "h": 2576,
+                    "name": "20220101-12-Architekturfotografie (3).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-12-Architekturfotografie (3).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-13-Architekturfotografie (4)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-13-Architekturfotografie (4)__2560.webp",
+                    "b": 3880,
+                    "h": 3744,
+                    "name": "20220101-13-Architekturfotografie (4).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-13-Architekturfotografie (4).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-14-Architekturfotografie (5)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-14-Architekturfotografie (5)__2560.webp",
+                    "b": 3295,
+                    "h": 3744,
+                    "name": "20220101-14-Architekturfotografie (5).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-14-Architekturfotografie (5).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-15-Architekturfotografie (6)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-15-Architekturfotografie (6)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-15-Architekturfotografie (6).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-15-Architekturfotografie (6).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-16-Architekturfotografie (7)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-16-Architekturfotografie (7)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-16-Architekturfotografie (7).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-16-Architekturfotografie (7).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-17-Architekturfotografie (7)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-17-Architekturfotografie (7)__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20220101-17-Architekturfotografie (7).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-17-Architekturfotografie (7).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-18-Architekturfotografie (8)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-18-Architekturfotografie (8)__2560.webp",
+                    "b": 6827,
+                    "h": 3840,
+                    "name": "20220101-18-Architekturfotografie (8).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-18-Architekturfotografie (8).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-19-Architekturfotografie (8)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-19-Architekturfotografie (8)__2560.webp",
+                    "b": 4285,
+                    "h": 2410,
+                    "name": "20220101-19-Architekturfotografie (8).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-19-Architekturfotografie (8).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-20-Architekturfotografie (9)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-20-Architekturfotografie (9)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-20-Architekturfotografie (9).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-20-Architekturfotografie (9).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-21-Architekturfotografie (9)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-21-Architekturfotografie (9)__2560.webp",
+                    "b": 4038,
+                    "h": 2271,
+                    "name": "20220101-21-Architekturfotografie (9).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-21-Architekturfotografie (9).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-22-Architekturfotografie (10)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-22-Architekturfotografie (10)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-22-Architekturfotografie (10).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-22-Architekturfotografie (10).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-23-Architekturfotografie (10)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-23-Architekturfotografie (10)__2560.webp",
+                    "b": 2583,
+                    "h": 4592,
+                    "name": "20220101-23-Architekturfotografie (10).png",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-23-Architekturfotografie (10).png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-24-Architekturfotografie (11)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-24-Architekturfotografie (11)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-24-Architekturfotografie (11).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-24-Architekturfotografie (11).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-25-Architekturfotografie (12)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-25-Architekturfotografie (12)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-25-Architekturfotografie (12).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-25-Architekturfotografie (12).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-26-Architekturfotografie (13)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-26-Architekturfotografie (13)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-26-Architekturfotografie (13).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-26-Architekturfotografie (13).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-27-Architekturfotografie (14)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-27-Architekturfotografie (14)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-27-Architekturfotografie (14).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-27-Architekturfotografie (14).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-28-Architekturfotografie (15)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-28-Architekturfotografie (15)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-28-Architekturfotografie (15).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-28-Architekturfotografie (15).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-29-Architekturfotografie (16)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-29-Architekturfotografie (16)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-29-Architekturfotografie (16).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-29-Architekturfotografie (16).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-30-Architekturfotografie (17)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-30-Architekturfotografie (17)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-30-Architekturfotografie (17).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-30-Architekturfotografie (17).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-31-Architekturfotografie (18)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-31-Architekturfotografie (18)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-31-Architekturfotografie (18).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-31-Architekturfotografie (18).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-32-Architekturfotografie (19)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-32-Architekturfotografie (19)__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-32-Architekturfotografie (19).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-32-Architekturfotografie (19).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-33-Architekturfotografie (20)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-33-Architekturfotografie (20)__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-33-Architekturfotografie (20).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-33-Architekturfotografie (20).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-34-Architekturfotografie (21)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-34-Architekturfotografie (21)__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "20220101-34-Architekturfotografie (21).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-34-Architekturfotografie (21).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-35-Architekturfotografie (22)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-35-Architekturfotografie (22)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-35-Architekturfotografie (22).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-35-Architekturfotografie (22).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-36-Architekturfotografie (23)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-36-Architekturfotografie (23)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-36-Architekturfotografie (23).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-36-Architekturfotografie (23).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-37-Architekturfotografie (24)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-37-Architekturfotografie (24)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-37-Architekturfotografie (24).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-37-Architekturfotografie (24).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-38-Architekturfotografie (25)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-38-Architekturfotografie (25)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-38-Architekturfotografie (25).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-38-Architekturfotografie (25).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-39-Architekturfotografie (26)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-39-Architekturfotografie (26)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-39-Architekturfotografie (26).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-39-Architekturfotografie (26).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-40-Architekturfotografie (27)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-40-Architekturfotografie (27)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-40-Architekturfotografie (27).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-40-Architekturfotografie (27).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-41-Architekturfotografie (28)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-41-Architekturfotografie (28)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-41-Architekturfotografie (28).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-41-Architekturfotografie (28).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-42-Architekturfotografie (29)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-42-Architekturfotografie (29)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-42-Architekturfotografie (29).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-42-Architekturfotografie (29).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-43-Architekturfotografie (30)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-43-Architekturfotografie (30)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-43-Architekturfotografie (30).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-43-Architekturfotografie (30).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-44-Architekturfotografie (31)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-44-Architekturfotografie (31)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-44-Architekturfotografie (31).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-44-Architekturfotografie (31).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-45-Architekturfotografie (32)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-45-Architekturfotografie (32)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-45-Architekturfotografie (32).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-45-Architekturfotografie (32).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-46-Architekturfotografie (33)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-46-Architekturfotografie (33)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-46-Architekturfotografie (33).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-46-Architekturfotografie (33).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-47-Architekturfotografie (34)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-47-Architekturfotografie (34)__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20220101-47-Architekturfotografie (34).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-47-Architekturfotografie (34).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-48-Architekturfotografie (35)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-48-Architekturfotografie (35)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-48-Architekturfotografie (35).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-48-Architekturfotografie (35).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-49-Architekturfotografie (36)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-49-Architekturfotografie (36)__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "20220101-49-Architekturfotografie (36).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-49-Architekturfotografie (36).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-50-Architekturfotografie (40)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-50-Architekturfotografie (40)__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20220101-50-Architekturfotografie (40).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-50-Architekturfotografie (40).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-51-Architekturfotografie (41)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-51-Architekturfotografie (41)__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20220101-51-Architekturfotografie (41).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-51-Architekturfotografie (41).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-52-Architekturfotografie (42)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-52-Architekturfotografie (42)__2560.webp",
+                    "b": 5268,
+                    "h": 2957,
+                    "name": "20220101-52-Architekturfotografie (42).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-52-Architekturfotografie (42).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-53-Architekturfotografie (43)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-53-Architekturfotografie (43)__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20220101-53-Architekturfotografie (43).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-53-Architekturfotografie (43).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-54-Architekturfotografie (44)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-54-Architekturfotografie (44)__2560.webp",
+                    "b": 5428,
+                    "h": 3047,
+                    "name": "20220101-54-Architekturfotografie (44).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-54-Architekturfotografie (44).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-55-Architekturfotografie (45)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-55-Architekturfotografie (45)__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20220101-55-Architekturfotografie (45).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-55-Architekturfotografie (45).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-56-Architekturfotografie (46)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-56-Architekturfotografie (46)__2560.webp",
+                    "b": 4879,
+                    "h": 2739,
+                    "name": "20220101-56-Architekturfotografie (46).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-56-Architekturfotografie (46).jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-57-Architekturfotografie (47)__800.webp",
+                    "m": "bilder-cache/projekte/2022-01-01 Architekturfotografie/20220101-57-Architekturfotografie (47)__2560.webp",
+                    "b": 5397,
+                    "h": 3036,
+                    "name": "20220101-57-Architekturfotografie (47).jpg",
+                    "original": "projekte/2022-01-01 Architekturfotografie/20220101-57-Architekturfotografie (47).jpg"
+                }
+            ],
+            "hm": []
         }
     ]
 };
