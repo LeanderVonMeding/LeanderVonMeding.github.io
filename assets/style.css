@@ -157,12 +157,21 @@ html {
     z-index: 0; /* eigener Stapel-Kontext: Slides können nie über Kopfzeile/Lightbox wachsen */
     width: 100%;
     /* Volle Breite statt volle Höhe: kein seitlicher Beschnitt mehr.
-       Der Hero folgt dem 16:9-Raster (56.25vw = Breite mal 9/16) und
-       wird nie höher als der Bildschirm. Auf dem Handy wird er so
-       niedrig, unter dem Bild bleibt Whitespace vor dem Text. */
+       Auf hohen (schmalen) Screens folgt der Hero dem 16:9-Raster
+       (56.25vw = Breite mal 9/16), nie höher als der Bildschirm.
+       Unten bleibt Whitespace vor dem Text. */
     height: min(56.25vw, 100vh);
     overflow: hidden;
     background: var(--kachel-bg);
+}
+
+/* Bildschirme bis 16:10 (und breiter): der Hero füllt den ganzen
+   Bildschirm. Erst auf allem, was höher ist, gilt die Raster-Höhe
+   mit Whitespace darunter. */
+@media (min-aspect-ratio: 16/10) {
+    .hero {
+        height: 100vh;
+    }
 }
 
 .slides {

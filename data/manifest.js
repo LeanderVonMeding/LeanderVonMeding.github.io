@@ -402,6 +402,125 @@ window.PORTFOLIO = {
             ]
         },
         {
+            "slug": "2026-10-19 Exhibition Learning Landscapes",
+            "titel": "Exhibition Learning Landscapes",
+            "datum": "2026-10-19",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-10-19 Exhibition Learning Landscapes",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-1-LER62945.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-2-LER62329.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-3-LER62709.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-4-LER62853.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-5-LER62268.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-1-LER62945.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-1-LER62945.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-2-LER62329.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-2-LER62329.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-3-LER62709.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-3-LER62709.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-4-LER62853.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-4-LER62853.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-5-LER62268.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-5-LER62268.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-6-LER62442__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-6-LER62442__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-6-LER62442.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-6-LER62442.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-7-LER62668__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-7-LER62668__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-7-LER62668.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-7-LER62668.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-8-LER62245__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-19 Exhibition Learning Landscapes/261019-8-LER62245__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261019-8-LER62245.jpg",
+                    "original": "projekte/2026-10-19 Exhibition Learning Landscapes/261019-8-LER62245.jpg"
+                }
+            ],
+            "hm": []
+        },
+        {
             "slug": "2026-10-08 STACK dMA",
             "titel": "STACK Ausstellung - dMA",
             "datum": "2026-10-08",
@@ -882,6 +1001,125 @@ window.PORTFOLIO = {
             ]
         },
         {
+            "slug": "2026-09-25 Wissenort LEIBNIZ.MITTE",
+            "titel": "Wissenort LEIBNIZ.MITTE",
+            "datum": "2026-09-25",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20260925-1-LER68700_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp__2560.webp",
+                    "b": 4583,
+                    "h": 2573,
+                    "name": "20260925-2-LER68477_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp__2560.webp",
+                    "b": 4490,
+                    "h": 2526,
+                    "name": "20260925-3-LER68381_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp__2560.webp",
+                    "b": 4879,
+                    "h": 2739,
+                    "name": "20260925-4-LER68591_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp__2560.webp",
+                    "b": 5421,
+                    "h": 3049,
+                    "name": "20260925-5-LER68665_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20260925-1-LER68700_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-1-LER68700_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp__2560.webp",
+                    "b": 4583,
+                    "h": 2573,
+                    "name": "20260925-2-LER68477_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-2-LER68477_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp__2560.webp",
+                    "b": 4490,
+                    "h": 2526,
+                    "name": "20260925-3-LER68381_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-3-LER68381_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp__2560.webp",
+                    "b": 4879,
+                    "h": 2739,
+                    "name": "20260925-4-LER68591_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-4-LER68591_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp__2560.webp",
+                    "b": 5421,
+                    "h": 3049,
+                    "name": "20260925-5-LER68665_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-5-LER68665_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-6-LER68555_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-6-LER68555_pp__2560.webp",
+                    "b": 5472,
+                    "h": 3072,
+                    "name": "20260925-6-LER68555_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-6-LER68555_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-7-LER69120_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-7-LER69120_pp__2560.webp",
+                    "b": 4730,
+                    "h": 2655,
+                    "name": "20260925-7-LER69120_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-7-LER69120_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-8-LER69292-HDR_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-8-LER69292-HDR_pp__2560.webp",
+                    "b": 5397,
+                    "h": 3036,
+                    "name": "20260925-8-LER69292-HDR_pp.jpg",
+                    "original": "projekte/2026-09-25 Wissenort LEIBNIZ.MITTE/20260925-8-LER69292-HDR_pp.jpg"
+                }
+            ],
+            "hm": []
+        },
+        {
             "slug": "2026-06-10 Real Estate Arena 26",
             "titel": "Real Estate Arena 2026",
             "datum": "2026-06-10",
@@ -1280,6 +1518,133 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-43-UNZS8786.jpg"
                 }
             ]
+        },
+        {
+            "slug": "2026-05-07 CiD Platzprojekt",
+            "titel": "CiD Platzprojekt",
+            "datum": "2026-05-07",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-05-07 CiD Platzprojekt",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-1-UNZS7181.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-2-UNZS7638.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-3-UNZS7141.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-4-UNZS7258.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-5-UNZS7852.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-1-UNZS7181.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-1-UNZS7181.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-2-UNZS7638.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-2-UNZS7638.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-3-UNZS7141.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-3-UNZS7141.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-4-UNZS7258.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-4-UNZS7258.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-5-UNZS7852.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-5-UNZS7852.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-6-UNZS7357__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-6-UNZS7357__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-6-UNZS7357.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-6-UNZS7357.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-7-UNZS7410__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-7-UNZS7410__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-7-UNZS7410.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-7-UNZS7410.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-8-UNZS7711__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-8-UNZS7711__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-8-UNZS7711.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-8-UNZS7711.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-9-UNZS7531__800.webp",
+                    "m": "bilder-cache/projekte/2026-05-07 CiD Platzprojekt/260507-9-UNZS7531__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260507-9-UNZS7531.jpg",
+                    "original": "projekte/2026-05-07 CiD Platzprojekt/260507-9-UNZS7531.jpg"
+                }
+            ],
+            "hm": []
         },
         {
             "slug": "2026-04-27 Baustellenbilder No5",
@@ -1842,6 +2207,180 @@ window.PORTFOLIO = {
             ]
         },
         {
+            "slug": "2026-02-26 BEING SO CONNECTED",
+            "titel": "BEING SO CONNECTED",
+            "datum": "2026-02-26",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-02-26 BEING SO CONNECTED",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp__2560.webp",
+                    "b": 4058,
+                    "h": 2278,
+                    "name": "260226-1-4O2A0841-5Sterne_pp.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-2-4O2A0930-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-3-4O2A0817-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-4-4O2A0990-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-5-4O2A0865-3Sterne_pp.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp__2560.webp",
+                    "b": 4058,
+                    "h": 2278,
+                    "name": "260226-1-4O2A0841-5Sterne_pp.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-1-4O2A0841-5Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-2-4O2A0930-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-2-4O2A0930-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-3-4O2A0817-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-3-4O2A0817-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-4-4O2A0990-5Sterne.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-4-4O2A0990-5Sterne.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "260226-5-4O2A0865-3Sterne_pp.jpg",
+                    "original": "projekte/2026-02-26 BEING SO CONNECTED/260226-5-4O2A0865-3Sterne_pp.jpg"
+                }
+            ],
+            "hm": []
+        },
+        {
+            "slug": "2026-02-24 Baustellenbilder No3",
+            "titel": "Baustellenbilder No3",
+            "datum": "2026-02-24",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-02-24 Baustellenbilder No3",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270295-5Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp__2560.webp",
+                    "b": 6827,
+                    "h": 3840,
+                    "name": "260224-P1270329-Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270369-4Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270382-5Sterne.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270295-5Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270295-5Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp__2560.webp",
+                    "b": 6827,
+                    "h": 3840,
+                    "name": "260224-P1270329-Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270329-Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270369-4Sterne_pp.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270369-4Sterne_pp.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne__800.webp",
+                    "m": "bilder-cache/projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne__2560.webp",
+                    "b": 3840,
+                    "h": 2160,
+                    "name": "260224-P1270382-5Sterne.jpg",
+                    "original": "projekte/2026-02-24 Baustellenbilder No3/260224-P1270382-5Sterne.jpg"
+                }
+            ],
+            "hm": []
+        },
+        {
             "slug": "2025-12-02 Baustellenbilder No2",
             "titel": "Baustellenbilder No2",
             "datum": "2025-12-02",
@@ -2192,6 +2731,253 @@ window.PORTFOLIO = {
                     "original": "projekte/2025-10-20 LaUm Raum der Ruhe/HM/20251020-15-4O2A2359.jpg"
                 }
             ]
+        },
+        {
+            "slug": "2025-06-19 Ausstellung WhoCares",
+            "titel": "Who Cares - Ausstellung",
+            "datum": "2025-06-19",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2025-06-19 Ausstellung WhoCares",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-1-4IMG_3672.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-2-5IMG_4134.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__2560.webp",
+                    "b": 5466,
+                    "h": 3069,
+                    "name": "20250619-3-5IMG_3657.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-4-5IMG_3652.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20250619-5-5IMG_4343.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-1-4IMG_3672.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-2-5IMG_4134.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__2560.webp",
+                    "b": 5466,
+                    "h": 3069,
+                    "name": "20250619-3-5IMG_3657.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-4-5IMG_3652.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "20250619-5-5IMG_4343.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919__2560.webp",
+                    "b": 6239,
+                    "h": 3503,
+                    "name": "20250619-6-4IMG_3919.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-7-4IMG_4013.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-8-5IMG_3813.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-9-5IMG_4293.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293.jpg"
+                }
+            ],
+            "hm": [
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20250619-10-5IMG_4278.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312__2560.webp",
+                    "b": 3504,
+                    "h": 6240,
+                    "name": "20250619-11-5IMG_4312.jpg",
+                    "original": "projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312.jpg"
+                }
+            ]
+        },
+        {
+            "slug": "2024-12-11 Lunchtime Lectures",
+            "titel": "Lunchtime Lectures",
+            "datum": "2024-12-11",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2024-12-11 Lunchtime Lectures",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-1-IMG_1788.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-2-Star-IMG_1671.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-3-Star-IMG_1750.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639__2560.webp",
+                    "b": 6221,
+                    "h": 3493,
+                    "name": "20241211-4-IMG_1639.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-5-IMG_1938.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-1-IMG_1788.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-1-IMG_1788.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-2-Star-IMG_1671.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-2-Star-IMG_1671.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-3-Star-IMG_1750.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-3-Star-IMG_1750.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639__2560.webp",
+                    "b": 6221,
+                    "h": 3493,
+                    "name": "20241211-4-IMG_1639.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-4-IMG_1639.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938__2560.webp",
+                    "b": 6240,
+                    "h": 3504,
+                    "name": "20241211-5-IMG_1938.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-5-IMG_1938.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-6-IMG_1973__800.webp",
+                    "m": "bilder-cache/projekte/2024-12-11 Lunchtime Lectures/20241211-6-IMG_1973__2560.webp",
+                    "b": 6210,
+                    "h": 3487,
+                    "name": "20241211-6-IMG_1973.jpg",
+                    "original": "projekte/2024-12-11 Lunchtime Lectures/20241211-6-IMG_1973.jpg"
+                }
+            ],
+            "hm": []
         }
     ]
 };
