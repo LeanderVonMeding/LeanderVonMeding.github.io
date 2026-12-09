@@ -156,7 +156,11 @@ html {
     position: relative;
     z-index: 0; /* eigener Stapel-Kontext: Slides können nie über Kopfzeile/Lightbox wachsen */
     width: 100%;
-    height: 100vh;
+    /* Volle Breite statt volle Höhe: kein seitlicher Beschnitt mehr.
+       Der Hero folgt dem 16:9-Raster (56.25vw = Breite mal 9/16) und
+       wird nie höher als der Bildschirm. Auf dem Handy wird er so
+       niedrig, unter dem Bild bleibt Whitespace vor dem Text. */
+    height: min(56.25vw, 100vh);
     overflow: hidden;
     background: var(--kachel-bg);
 }
@@ -292,6 +296,14 @@ html {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.25rem;
     }
+
+    /* Zwei Titelzeilen reservieren: Einbrechende Titel hängen nach
+       unten, das Bild bleibt in der Zeilenhöhe und die Raster-
+       linie bleibt eine pro Zeile */
+    .karte-info {
+        line-height: 1.3;
+        height: 2.6em; /* genau zwei Zeilen */
+    }
 }
 @media (max-aspect-ratio: 9/16) {
     .contact-sheet { grid-template-columns: 1fr; }
@@ -368,7 +380,10 @@ html {
     opacity: 1;
 }
 
-/* Beschriftung unter der Kachel (Contact-Sheet-Nummerierung-Feeling) */
+/* Beschriftung unter der Kachel (Contact-Sheet-Nummerierung-Feeling).
+   Die Reserve für eine zweite Titelzeile gibt es nur bei zwei
+   Spalten und schmaler (siehe MediaQuery unten): Lange Titel
+   laufen dann nach unten, statt das Bild hochzudrücken. */
 .karte-info {
     display: flex;
     justify-content: space-between;
@@ -444,23 +459,64 @@ html {
 }
 
 /* -------------------------
-   Honorable Mentions
+   Zusatzbilder ("+"): aufklappbarer Abschnitt,
+   standardmäßig zugeklappt. Das + dreht sich beim
+   Aufklappen zum ×, ein Klick schließt wieder.
    ------------------------- */
-.hm-titel {
-    font-weight: 200;
-    font-size: 1rem;
-    color: var(--muted);
-    margin-bottom: 2rem;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-}
-
 .hm-block {
     display: none;
 }
 
 .hm-block.sichtbar {
     display: block;
+}
+
+.hm-titel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    color: var(--muted);
+    opacity: 0.5; /* halbe Deckkraft */
+    font-weight: 200;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    list-style: none; /* Firefox/Chrome: Standard-Pfeil aus */
+    user-select: none;
+    transition: transform 0.3s ease, opacity 0.25s ease;
+}
+
+/* Safari und ältere Chrome: Dreieck-Marker ausblenden */
+.hm-titel::-webkit-details-marker {
+    display: none;
+}
+
+/* aufgeklappt: aus + wird × */
+.hm-details[open] > .hm-titel {
+    transform: rotate(45deg);
+}
+
+.hm-titel:hover {
+    opacity: 1;
+}
+
+/* Abstand zwischen + und dem Bildraster im aufgeklappten Zustand */
+.hm-details .contact-sheet {
+    margin-top: 2rem;
+}
+
+/* Zugeklappt: dasselbe Maß Platz nach unten (16vh), das die
+   Überschrift nach oben zur Slideshow hat */
+.hm-details:not([open]) {
+    margin-bottom: 16vh;
+}
+
+/* Ende der Hauptbilder bis +: halber Abstand (8vh statt 16vh),
+   gilt nur, wenn der +-Abschnitt tatsächlich folgt */
+#foto-raster:has(+ .hm-block.sichtbar) {
+    margin-bottom: 8vh;
 }
 
 /* -------------------------

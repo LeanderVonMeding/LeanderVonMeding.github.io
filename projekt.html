@@ -23,7 +23,7 @@
         <a class="logo" href="index.html">&larr; Leander<br>von Meding</a>
     </header>
 
-    <!-- Projekt-Slideshow, volle Bildschirmhöhe -->
+    <!-- Projekt-Slideshow, volle Breite, Höhe im 16:9-Raster -->
     <section class="hero">
         <div class="slides" id="hero-slides"></div>
         <div class="scroll-hinweis" aria-hidden="true"><span></span></div>
@@ -41,10 +41,12 @@
         <!-- Contact Sheet der besten Bilder -->
         <section class="contact-sheet" id="foto-raster"></section>
 
-        <!-- Honorable Mentions (nur sichtbar, wenn vorhanden) -->
+        <!-- Zusatzbilder: aufklappbarer Abschnitt, standardmäßig zu -->
         <section class="hm-block" id="hm-block">
-            <h2 class="hm-titel">Honorable Mentions</h2>
-            <section class="contact-sheet" id="hm-raster"></section>
+            <details class="hm-details" id="hm-details">
+                <summary class="hm-titel" aria-label="Weitere Bilder anzeigen">+</summary>
+                <section class="contact-sheet" id="hm-raster"></section>
+            </details>
         </section>
 
     </main>

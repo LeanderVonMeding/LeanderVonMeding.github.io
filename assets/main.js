@@ -296,7 +296,18 @@ function initProjekt() {
     }
 
     baueRasterlinien(raster);
-    if (p.hm && p.hm.length) baueRasterlinien(hmRaster);
+    if (p.hm && p.hm.length) {
+        baueRasterlinien(hmRaster);
+        /* Auf-/Zuklappen des +-Abschnitts als resize melden, damit
+           die Linien nachziehen; unsichtbar gezeichnet wird nicht
+           (siehe baueRasterlinien). */
+        const hmDetails = hmRaster.closest('details');
+        if (hmDetails) {
+            hmDetails.addEventListener('toggle', () => {
+                window.dispatchEvent(new Event('resize'));
+            });
+        }
+    }
 
     initProjektNav(p);
 }
@@ -359,6 +370,14 @@ function baueRasterlinien(raster) {
 
     const zeichnen = () => {
         linien.innerHTML = '';
+        /* Zugeklappter +-Abschnitt: der Browser blendet den Inhalt
+           aus, aber je nach Browser (Chrome: content-visibility)
+           bleibt das Raster trotzdem messbar und die Kanten lägen
+           an falscher Stelle. Den Klappzustand deshalb direkt
+           prüfen; oben werden alte Linien immer gelöscht. */
+        const klapp = raster.closest('details');
+        if (klapp && !klapp.open) return;
+        if (!raster.offsetParent) return;
         const bilder = raster.querySelectorAll('.karte-bild');
         if (!bilder.length) return;
 

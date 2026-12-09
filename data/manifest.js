@@ -402,6 +402,886 @@ window.PORTFOLIO = {
             ]
         },
         {
+            "slug": "2026-10-08 STACK dMA",
+            "titel": "STACK Ausstellung - dMA",
+            "datum": "2026-10-08",
+            "auftraggeber": "Leibniz Universität Hannover",
+            "text": "",
+            "ordner": "projekte/2026-10-08 STACK dMA",
+            "format": "16/9",
+            "cover": "bilder-cache/projekte/2026-10-08 STACK dMA/261010-1-LER60643__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261010-1-LER60643__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261010-1-LER60643__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261010-1-LER60643.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261010-1-LER60643.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-2-LER69590__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-2-LER69590__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-2-LER69590.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-2-LER69590.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-24-LER62475__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-24-LER62475__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-24-LER62475.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-24-LER62475.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-9-LER60404__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-9-LER60404__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-9-LER60404.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-9-LER60404.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-10-LER63538__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-10-LER63538__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-10-LER63538.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-10-LER63538.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261010-1-LER60643__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261010-1-LER60643__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261010-1-LER60643.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261010-1-LER60643.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-2-LER69590__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-2-LER69590__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-2-LER69590.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-2-LER69590.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-3-LER60273__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-3-LER60273__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-3-LER60273.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-3-LER60273.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-4-LER61408__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-4-LER61408__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-4-LER61408.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-4-LER61408.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-5-LER69554__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-5-LER69554__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-5-LER69554.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-5-LER69554.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-6-LER61276__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-6-LER61276__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-6-LER61276.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-6-LER61276.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-7-LER60507__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-7-LER60507__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-7-LER60507.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-7-LER60507.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-8-LER60089__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-8-LER60089__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-8-LER60089.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-8-LER60089.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-9-LER60404__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-9-LER60404__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-9-LER60404.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-9-LER60404.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-10-LER63538__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-10-LER63538__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-10-LER63538.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-10-LER63538.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261007-11-LER61113__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261007-11-LER61113__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261007-11-LER61113.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261007-11-LER61113.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261007-12-LER61041__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261007-12-LER61041__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261007-12-LER61041.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261007-12-LER61041.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-13-LER61214__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-13-LER61214__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-13-LER61214.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-13-LER61214.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-14-LER61219__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-14-LER61219__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-14-LER61219.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-14-LER61219.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-15-LER61224__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-15-LER61224__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-15-LER61224.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-15-LER61224.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-16-LER61227__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-16-LER61227__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-16-LER61227.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-16-LER61227.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-17-LER61235__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-17-LER61235__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-17-LER61235.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-17-LER61235.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-18-LER61267__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-18-LER61267__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-18-LER61267.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-18-LER61267.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-19-LER61272__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-19-LER61272__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-19-LER61272.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-19-LER61272.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-20-LER61335__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-20-LER61335__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-20-LER61335.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-20-LER61335.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-21-LER61674__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-21-LER61674__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-21-LER61674.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-21-LER61674.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-22-LER61906__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-22-LER61906__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-22-LER61906.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-22-LER61906.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-23-LER62235__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-23-LER62235__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-23-LER62235.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-23-LER62235.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-24-LER62475__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-24-LER62475__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-24-LER62475.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-24-LER62475.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-25-LER63221__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-25-LER63221__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-25-LER63221.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-25-LER63221.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-26-LER63273__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-26-LER63273__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-26-LER63273.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-26-LER63273.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-27-LER63358__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-27-LER63358__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-27-LER63358.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-27-LER63358.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-28-LER63413__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-28-LER63413__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-28-LER63413.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-28-LER63413.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-29-LER63464__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-29-LER63464__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-29-LER63464.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-29-LER63464.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-30-LER63565__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-30-LER63565__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-30-LER63565.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-30-LER63565.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-31-LER60428__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/261008-31-LER60428__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-31-LER60428.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/261008-31-LER60428.jpg"
+                }
+            ],
+            "hm": [
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261006-32-LER69882__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261006-32-LER69882__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "261006-32-LER69882.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261006-32-LER69882.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-33-LER61299__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-33-LER61299__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-33-LER61299.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-33-LER61299.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-34-LER61310__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-34-LER61310__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-34-LER61310.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-34-LER61310.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-35-16+17-LER61256__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-35-16+17-LER61256__2560.webp",
+                    "b": 3832,
+                    "h": 2156,
+                    "name": "261008-35-16+17-LER61256.png",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-35-16+17-LER61256.png"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-36-LER61312__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-36-LER61312__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-36-LER61312.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-36-LER61312.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-37-LER61598__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-37-LER61598__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-37-LER61598.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-37-LER61598.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-38-LER61737__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-38-LER61737__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-38-LER61737.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-38-LER61737.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-39-LER61822__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-39-LER61822__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-39-LER61822.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-39-LER61822.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-40-LER62047__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-40-LER62047__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-40-LER62047.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-40-LER62047.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-41-LER62099__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-41-LER62099__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-41-LER62099.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-41-LER62099.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-42-LER62227__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-42-LER62227__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-42-LER62227.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-42-LER62227.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-43-LER62268__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-43-LER62268__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-43-LER62268.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-43-LER62268.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-44-LER62333__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-44-LER62333__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-44-LER62333.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-44-LER62333.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-45-LER62359__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-45-LER62359__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-45-LER62359.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-45-LER62359.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-46-LER62540__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-46-LER62540__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-46-LER62540.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-46-LER62540.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-47-LER63386__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-47-LER63386__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-47-LER63386.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-47-LER63386.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-48-LER63481__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-48-LER63481__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-48-LER63481.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-48-LER63481.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-49-LER69616__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-49-LER69616__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-49-LER69616.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-49-LER69616.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-50-LER60484__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-50-LER60484__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-50-LER60484.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-50-LER60484.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-51-LER60527__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-51-LER60527__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-51-LER60527.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-51-LER60527.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-52-LER60554__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261008-52-LER60554__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261008-52-LER60554.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261008-52-LER60554.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261010-53-LER60656__800.webp",
+                    "m": "bilder-cache/projekte/2026-10-08 STACK dMA/HM/261010-53-LER60656__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
+                    "name": "261010-53-LER60656.jpg",
+                    "original": "projekte/2026-10-08 STACK dMA/HM/261010-53-LER60656.jpg"
+                }
+            ]
+        },
+        {
+            "slug": "2026-06-10 Real Estate Arena 26",
+            "titel": "Real Estate Arena 2026",
+            "datum": "2026-06-10",
+            "auftraggeber": "Ressource Architektur",
+            "text": "",
+            "ordner": "projekte/2026-06-10 Real Estate Arena 26",
+            "format": "3/2",
+            "cover": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__800.webp",
+            "slideshow": [
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-1-UNZS3812.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-2-UNZS4356.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-11-UNZS8737.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-6-UNZS8628.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-18-UNZS8892.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892.jpg"
+                }
+            ],
+            "bilder": [
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-1-UNZS3812.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-1-UNZS3812.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-2-UNZS4356.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-2-UNZS4356.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-3-UNZS3767__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-3-UNZS3767__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-3-UNZS3767.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-3-UNZS3767.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-4-UNZS3737__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-4-UNZS3737__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-4-UNZS3737.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-4-UNZS3737.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-5-UNZS5458__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-5-UNZS5458__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-5-UNZS5458.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-5-UNZS5458.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-6-UNZS8628.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-6-UNZS8628.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-7-UNZS8542__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-7-UNZS8542__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "260610-7-UNZS8542.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-7-UNZS8542.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-8-UNZS3934__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-8-UNZS3934__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-8-UNZS3934.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-8-UNZS3934.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-9-UNZS3297__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-9-UNZS3297__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-9-UNZS3297.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-9-UNZS3297.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-10-UNZS3260__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-10-UNZS3260__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-10-UNZS3260.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-10-UNZS3260.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-11-UNZS8737.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-11-UNZS8737.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-12-UNZS3774__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-12-UNZS3774__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "260610-12-UNZS3774.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-12-UNZS3774.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-13-UNZS4874__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-13-UNZS4874__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-13-UNZS4874.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-13-UNZS4874.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-14-UNZS8780__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-14-UNZS8780__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-14-UNZS8780.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-14-UNZS8780.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-15-UNZS5054__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-15-UNZS5054__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-15-UNZS5054.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-15-UNZS5054.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-16-UNZS5000__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-16-UNZS5000__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-16-UNZS5000.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-16-UNZS5000.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-17-UNZS8813__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-17-UNZS8813__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-17-UNZS8813.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-17-UNZS8813.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-18-UNZS8892.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/260610-18-UNZS8892.jpg"
+                }
+            ],
+            "hm": [
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260613-19-PS-UNZS3376__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260613-19-PS-UNZS3376__2560.webp",
+                    "b": 3840,
+                    "h": 2569,
+                    "name": "260613-19-PS-UNZS3376.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260613-19-PS-UNZS3376.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-20-UNZS3488__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-20-UNZS3488__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-20-UNZS3488.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-20-UNZS3488.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-21-UNZS3587__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-21-UNZS3587__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-21-UNZS3587.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-21-UNZS3587.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-22-UNZS3597__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-22-UNZS3597__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-22-UNZS3597.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-22-UNZS3597.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-23-UNZS3251__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-23-UNZS3251__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "260610-23-UNZS3251.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-23-UNZS3251.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-24-UNZS3690__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-24-UNZS3690__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-24-UNZS3690.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-24-UNZS3690.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-25-UNZS3760__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-25-UNZS3760__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-25-UNZS3760.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-25-UNZS3760.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-26-UNZS3962__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-26-UNZS3962__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-26-UNZS3962.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-26-UNZS3962.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-27-UNZS4030__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-27-UNZS4030__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-27-UNZS4030.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-27-UNZS4030.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-28-UNZS4033__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-28-UNZS4033__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-28-UNZS4033.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-28-UNZS4033.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-29-UNZS4397__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-29-UNZS4397__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-29-UNZS4397.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-29-UNZS4397.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-30-UNZS4461__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-30-UNZS4461__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-30-UNZS4461.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-30-UNZS4461.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-31-UNZS4563__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-31-UNZS4563__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-31-UNZS4563.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-31-UNZS4563.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-32-UNZS4634__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-32-UNZS4634__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-32-UNZS4634.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-32-UNZS4634.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-33-UNZS4787__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-33-UNZS4787__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-33-UNZS4787.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-33-UNZS4787.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-34-UNZS4795__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-34-UNZS4795__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-34-UNZS4795.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-34-UNZS4795.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-35-UNZS4933__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-35-UNZS4933__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "260610-35-UNZS4933.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-35-UNZS4933.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-36-UNZS5305__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-36-UNZS5305__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-36-UNZS5305.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-36-UNZS5305.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-37-UNZS5312__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-37-UNZS5312__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "260610-37-UNZS5312.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-37-UNZS5312.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-38-UNZS5523__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-38-UNZS5523__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-38-UNZS5523.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-38-UNZS5523.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-39-UNZS8591__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-39-UNZS8591__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-39-UNZS8591.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-39-UNZS8591.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-40-UNZS8666__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-40-UNZS8666__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-40-UNZS8666.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-40-UNZS8666.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-41-UNZS8728__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-41-UNZS8728__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-41-UNZS8728.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-41-UNZS8728.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-42-UNZS8755__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-42-UNZS8755__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-42-UNZS8755.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-42-UNZS8755.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-43-UNZS8786__800.webp",
+                    "m": "bilder-cache/projekte/2026-06-10 Real Estate Arena 26/HM/260610-43-UNZS8786__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "260610-43-UNZS8786.jpg",
+                    "original": "projekte/2026-06-10 Real Estate Arena 26/HM/260610-43-UNZS8786.jpg"
+                }
+            ]
+        },
+        {
             "slug": "2026-04-27 Baustellenbilder No5",
             "titel": "Baustellenbilder No5",
             "datum": "2026-04-27",
