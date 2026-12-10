@@ -1797,14 +1797,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-04-27 Baustellenbilder No5/HM/260413-12-UNZS5328.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/HM/260427-13-UNZS6435__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/HM/260427-13-UNZS6435__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260427-13-UNZS6435.jpg",
-                    "original": "projekte/2026-04-27 Baustellenbilder No5/HM/260427-13-UNZS6435.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/HM/260427-14-UNZS6479__800.webp",
                     "m": "bilder-cache/projekte/2026-04-27 Baustellenbilder No5/HM/260427-14-UNZS6479__2560.webp",
                     "b": 3840,
@@ -1889,12 +1881,12 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-04-13 Baustellenbilder No4/260402-4-UNZS4483.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552__2560.webp",
+                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-6-UNZS5703__800.webp",
+                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-6-UNZS5703__2560.webp",
                     "b": 3840,
                     "h": 2156,
-                    "name": "260413-5-UNZS5552.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552.jpg"
+                    "name": "260413-6-UNZS5703.jpg",
+                    "original": "projekte/2026-04-13 Baustellenbilder No4/260413-6-UNZS5703.jpg"
                 }
             ],
             "bilder": [
@@ -1931,14 +1923,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-04-13 Baustellenbilder No4/260402-4-UNZS4483.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260413-5-UNZS5552.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/260413-5-UNZS5552.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-6-UNZS5703__800.webp",
                     "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-6-UNZS5703__2560.webp",
                     "b": 3840,
@@ -1953,14 +1937,6 @@ window.PORTFOLIO = {
                     "h": 2156,
                     "name": "260402-7-UNZS4323.jpg",
                     "original": "projekte/2026-04-13 Baustellenbilder No4/260402-7-UNZS4323.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-8-UNZS5646__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-8-UNZS5646__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260413-8-UNZS5646.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/260413-8-UNZS5646.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260402-9-UNZS4354__800.webp",
@@ -1993,14 +1969,6 @@ window.PORTFOLIO = {
                     "h": 2156,
                     "name": "260413-12-UNZS5699.jpg",
                     "original": "projekte/2026-04-13 Baustellenbilder No4/260413-12-UNZS5699.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260402-13-UNZS4369__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260402-13-UNZS4369__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260402-13-UNZS4369.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/260402-13-UNZS4369.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260402-15-UNZS4510__800.webp",
@@ -2067,14 +2035,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2026-04-13 Baustellenbilder No4/260413-31-UNZS5685.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-32-UNZS5569__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-32-UNZS5569__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260413-32-UNZS5569.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/260413-32-UNZS5569.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-35-UNZS5614__800.webp",
                     "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/260413-35-UNZS5614__2560.webp",
                     "b": 3840,
@@ -2092,14 +2052,6 @@ window.PORTFOLIO = {
                 }
             ],
             "hm": [
-                {
-                    "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/HM/260402-14-UNZS4372__800.webp",
-                    "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/HM/260402-14-UNZS4372__2560.webp",
-                    "b": 3840,
-                    "h": 2156,
-                    "name": "260402-14-UNZS4372.jpg",
-                    "original": "projekte/2026-04-13 Baustellenbilder No4/HM/260402-14-UNZS4372.jpg"
-                },
                 {
                     "k": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/HM/260413-17-UNZS5656__800.webp",
                     "m": "bilder-cache/projekte/2026-04-13 Baustellenbilder No4/HM/260413-17-UNZS5656__2560.webp",
@@ -2733,146 +2685,146 @@ window.PORTFOLIO = {
             ]
         },
         {
-            "slug": "2025-06-19 Ausstellung WhoCares",
+            "slug": "2025-06-19 WhoCares",
             "titel": "Who Cares - Ausstellung",
             "datum": "2025-06-19",
             "auftraggeber": "Leibniz Universität Hannover",
             "text": "",
-            "ordner": "projekte/2025-06-19 Ausstellung WhoCares",
+            "ordner": "projekte/2025-06-19 WhoCares",
             "format": "16/9",
-            "cover": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
+            "cover": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672__800.webp",
             "slideshow": [
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-1-4IMG_3672.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__2560.webp",
-                    "b": 6240,
-                    "h": 3504,
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
                     "name": "20250619-2-5IMG_4134.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657__2560.webp",
                     "b": 5466,
                     "h": 3069,
                     "name": "20250619-3-5IMG_3657.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-4-5IMG_3652.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343__2560.webp",
                     "b": 3840,
                     "h": 2156,
                     "name": "20250619-5-5IMG_4343.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343.jpg"
                 }
             ],
             "bilder": [
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-1-4IMG_3672.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-1-4IMG_3672.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-1-4IMG_3672.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134__2560.webp",
-                    "b": 6240,
-                    "h": 3504,
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134__2560.webp",
+                    "b": 3840,
+                    "h": 2156,
                     "name": "20250619-2-5IMG_4134.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-2-5IMG_4134.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-2-5IMG_4134.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657__2560.webp",
                     "b": 5466,
                     "h": 3069,
                     "name": "20250619-3-5IMG_3657.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-3-5IMG_3657.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-3-5IMG_3657.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-4-5IMG_3652.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-4-5IMG_3652.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-4-5IMG_3652.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343__2560.webp",
                     "b": 3840,
                     "h": 2156,
                     "name": "20250619-5-5IMG_4343.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-5-5IMG_4343.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-5-5IMG_4343.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-6-4IMG_3919__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-6-4IMG_3919__2560.webp",
                     "b": 6239,
                     "h": 3503,
                     "name": "20250619-6-4IMG_3919.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-6-4IMG_3919.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-6-4IMG_3919.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-7-4IMG_4013__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-7-4IMG_4013__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-7-4IMG_4013.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-7-4IMG_4013.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-7-4IMG_4013.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-8-5IMG_3813__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-8-5IMG_3813__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-8-5IMG_3813.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-8-5IMG_3813.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-8-5IMG_3813.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-9-5IMG_4293__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/20250619-9-5IMG_4293__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-9-5IMG_4293.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/20250619-9-5IMG_4293.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/20250619-9-5IMG_4293.jpg"
                 }
             ],
             "hm": [
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/HM/20250619-10-5IMG_4278__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/HM/20250619-10-5IMG_4278__2560.webp",
                     "b": 6240,
                     "h": 3504,
                     "name": "20250619-10-5IMG_4278.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-10-5IMG_4278.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/HM/20250619-10-5IMG_4278.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312__800.webp",
-                    "m": "bilder-cache/projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312__2560.webp",
+                    "k": "bilder-cache/projekte/2025-06-19 WhoCares/HM/20250619-11-5IMG_4312__800.webp",
+                    "m": "bilder-cache/projekte/2025-06-19 WhoCares/HM/20250619-11-5IMG_4312__2560.webp",
                     "b": 3504,
                     "h": 6240,
                     "name": "20250619-11-5IMG_4312.jpg",
-                    "original": "projekte/2025-06-19 Ausstellung WhoCares/HM/20250619-11-5IMG_4312.jpg"
+                    "original": "projekte/2025-06-19 WhoCares/HM/20250619-11-5IMG_4312.jpg"
                 }
             ]
         },
