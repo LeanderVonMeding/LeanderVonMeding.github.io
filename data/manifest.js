@@ -2939,89 +2939,121 @@ window.PORTFOLIO = {
             "text": "",
             "ordner": "projekte/2023-05-11 Arne Jacobsen Foyer",
             "format": "3/2",
-            "cover": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
+            "cover": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628__800.webp",
             "slideshow": [
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__2560.webp",
-                    "b": 1080,
-                    "h": 786,
-                    "name": "20230511-1-DSC00628-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "140216-1-DSC00628.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__2560.webp",
-                    "b": 720,
-                    "h": 1080,
-                    "name": "20230511-2-DSC00561-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__2560.webp",
+                    "b": 3808,
+                    "h": 2539,
+                    "name": "140215-2-DSC00418-pp.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__2560.webp",
-                    "b": 1080,
-                    "h": 720,
-                    "name": "20230511-3-DSC00418.png",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418.png"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "140216-5-DSC00456.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__2560.webp",
-                    "b": 1080,
-                    "h": 720,
-                    "name": "20230511-4-DSC00457-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "140216-6-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__2560.webp",
-                    "b": 720,
-                    "h": 1080,
-                    "name": "20230511-5-DSC00489.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__2560.webp",
+                    "b": 3683,
+                    "h": 2455,
+                    "name": "140216-7-DSC00498.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498.jpg"
                 }
             ],
             "bilder": [
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR__2560.webp",
-                    "b": 1080,
-                    "h": 786,
-                    "name": "20230511-1-DSC00628-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-1-DSC00628-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "140216-1-DSC00628.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR__2560.webp",
-                    "b": 720,
-                    "h": 1080,
-                    "name": "20230511-2-DSC00561-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-2-DSC00561-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__2560.webp",
+                    "b": 3808,
+                    "h": 2539,
+                    "name": "140215-2-DSC00418-pp.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418__2560.webp",
-                    "b": 1080,
-                    "h": 720,
-                    "name": "20230511-3-DSC00418.png",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-3-DSC00418.png"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "140216-5-DSC00456.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR__2560.webp",
-                    "b": 1080,
-                    "h": 720,
-                    "name": "20230511-4-DSC00457-HDR.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-4-DSC00457-HDR.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__2560.webp",
+                    "b": 2560,
+                    "h": 3840,
+                    "name": "140216-6-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489__2560.webp",
-                    "b": 720,
-                    "h": 1080,
-                    "name": "20230511-5-DSC00489.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/20230511-5-DSC00489.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__2560.webp",
+                    "b": 3683,
+                    "h": 2455,
+                    "name": "140216-7-DSC00498.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538__2560.webp",
+                    "b": 2371,
+                    "h": 3557,
+                    "name": "140216-8-DSC00538.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551__2560.webp",
+                    "b": 3508,
+                    "h": 2339,
+                    "name": "140216-9-DSC00551.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562__2560.webp",
+                    "b": 2112,
+                    "h": 3168,
+                    "name": "140216-10-DSC00562.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579__2560.webp",
+                    "b": 3367,
+                    "h": 2245,
+                    "name": "140216-11-DSC00579.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579.jpg"
                 }
             ],
             "hm": []
