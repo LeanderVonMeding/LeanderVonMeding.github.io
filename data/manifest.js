@@ -2935,7 +2935,7 @@ window.PORTFOLIO = {
             "slug": "2023-05-11 Arne Jacobsen Foyer",
             "titel": "Arne Jacobsen Foyer",
             "datum": "2023-05-11",
-            "auftraggeber": "Leibniz Universität Hannover",
+            "auftraggeber": "Architekturfotografie",
             "text": "",
             "ordner": "projekte/2023-05-11 Arne Jacobsen Foyer",
             "format": "3/2",
@@ -2950,36 +2950,36 @@ window.PORTFOLIO = {
                     "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__2560.webp",
-                    "b": 3808,
-                    "h": 2539,
-                    "name": "140215-2-DSC00418-pp.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579__2560.webp",
+                    "b": 3367,
+                    "h": 2245,
+                    "name": "140216-2-DSC00579.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__2560.webp",
-                    "b": 3840,
-                    "h": 2560,
-                    "name": "140216-5-DSC00456.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__2560.webp",
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489__2560.webp",
                     "b": 2560,
                     "h": 3840,
-                    "name": "140216-6-DSC00489.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489.jpg"
+                    "name": "140216-4-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__2560.webp",
-                    "b": 3683,
-                    "h": 2455,
-                    "name": "140216-7-DSC00498.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498.jpg"
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562__2560.webp",
+                    "b": 2112,
+                    "h": 3168,
+                    "name": "140216-8-DSC00562.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551__2560.webp",
+                    "b": 3508,
+                    "h": 2339,
+                    "name": "140216-9-DSC00551.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551.jpg"
                 }
             ],
             "bilder": [
@@ -2992,44 +2992,52 @@ window.PORTFOLIO = {
                     "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-1-DSC00628.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp__2560.webp",
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579__2560.webp",
+                    "b": 3367,
+                    "h": 2245,
+                    "name": "140216-2-DSC00579.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-2-DSC00579.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-3-DSC00418-pp__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140215-3-DSC00418-pp__2560.webp",
                     "b": 3808,
                     "h": 2539,
-                    "name": "140215-2-DSC00418-pp.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140215-2-DSC00418-pp.jpg"
+                    "name": "140215-3-DSC00418-pp.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140215-3-DSC00418-pp.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456__2560.webp",
-                    "b": 3840,
-                    "h": 2560,
-                    "name": "140216-5-DSC00456.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-5-DSC00456.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489__2560.webp",
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489__2560.webp",
                     "b": 2560,
                     "h": 3840,
-                    "name": "140216-6-DSC00489.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00489.jpg"
+                    "name": "140216-4-DSC00489.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-4-DSC00489.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498__2560.webp",
-                    "b": 3683,
-                    "h": 2455,
-                    "name": "140216-7-DSC00498.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00498.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538__2560.webp",
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00538__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00538__2560.webp",
                     "b": 2371,
                     "h": 3557,
-                    "name": "140216-8-DSC00538.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00538.jpg"
+                    "name": "140216-6-DSC00538.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-6-DSC00538.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00456__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00456__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "140216-7-DSC00456.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-7-DSC00456.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562__2560.webp",
+                    "b": 2112,
+                    "h": 3168,
+                    "name": "140216-8-DSC00562.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-8-DSC00562.jpg"
                 },
                 {
                     "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551__800.webp",
@@ -3038,31 +3046,24 @@ window.PORTFOLIO = {
                     "h": 2339,
                     "name": "140216-9-DSC00551.jpg",
                     "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-9-DSC00551.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562__2560.webp",
-                    "b": 2112,
-                    "h": 3168,
-                    "name": "140216-10-DSC00562.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-10-DSC00562.jpg"
-                },
-                {
-                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579__800.webp",
-                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579__2560.webp",
-                    "b": 3367,
-                    "h": 2245,
-                    "name": "140216-11-DSC00579.jpg",
-                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/140216-11-DSC00579.jpg"
                 }
             ],
-            "hm": []
+            "hm": [
+                {
+                    "k": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/HM/140216-5-DSC00498__800.webp",
+                    "m": "bilder-cache/projekte/2023-05-11 Arne Jacobsen Foyer/HM/140216-5-DSC00498__2560.webp",
+                    "b": 3683,
+                    "h": 2455,
+                    "name": "140216-5-DSC00498.jpg",
+                    "original": "projekte/2023-05-11 Arne Jacobsen Foyer/HM/140216-5-DSC00498.jpg"
+                }
+            ]
         },
         {
             "slug": "2022-08-15 Toblerone Limmerstraße",
             "titel": "Toblerone Limmerstraße",
             "datum": "2022-08-15",
-            "auftraggeber": "Leibniz Universität Hannover",
+            "auftraggeber": "Architekturfotografie",
             "text": "",
             "ordner": "projekte/2022-08-15 Toblerone Limmerstraße",
             "format": "3/2",
@@ -3083,14 +3084,6 @@ window.PORTFOLIO = {
                     "h": 4323,
                     "name": "20220815-2-_MG_1029.png",
                     "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-2-_MG_1029.png"
-                },
-                {
-                    "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__800.webp",
-                    "m": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2__2560.webp",
-                    "b": 2128,
-                    "h": 2576,
-                    "name": "20220815-3-_MG_2089-Pano-HDR-2.png",
-                    "original": "projekte/2022-08-15 Toblerone Limmerstraße/20220815-3-_MG_2089-Pano-HDR-2.png"
                 },
                 {
                     "k": "bilder-cache/projekte/2022-08-15 Toblerone Limmerstraße/20220815-4-_MG_2136-HDR__800.webp",
@@ -3157,7 +3150,7 @@ window.PORTFOLIO = {
             "slug": "2022-06-23 NordLB",
             "titel": "NordLB",
             "datum": "2022-06-23",
-            "auftraggeber": "Leibniz Universität Hannover",
+            "auftraggeber": "Architekturfotografie",
             "text": "",
             "ordner": "projekte/2022-06-23 NordLB",
             "format": "3/2",
@@ -3172,14 +3165,6 @@ window.PORTFOLIO = {
                     "original": "projekte/2022-06-23 NordLB/220623-1-_MG_9542.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__800.webp",
-                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-2-_MG_9470__2560.webp",
-                    "b": 2560,
-                    "h": 3840,
-                    "name": "220623-2-_MG_9470.jpg",
-                    "original": "projekte/2022-06-23 NordLB/220623-2-_MG_9470.jpg"
-                },
-                {
                     "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__800.webp",
                     "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-3-_MG_9477__2560.webp",
                     "b": 2560,
@@ -3188,20 +3173,28 @@ window.PORTFOLIO = {
                     "original": "projekte/2022-06-23 NordLB/220623-3-_MG_9477.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__800.webp",
-                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-4-_MG_9483__2560.webp",
-                    "b": 2808,
-                    "h": 3744,
-                    "name": "220623-4-_MG_9483.jpg",
-                    "original": "projekte/2022-06-23 NordLB/220623-4-_MG_9483.jpg"
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-7-_MG_9514__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-7-_MG_9514__2560.webp",
+                    "b": 3840,
+                    "h": 2560,
+                    "name": "220623-7-_MG_9514.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-7-_MG_9514.jpg"
                 },
                 {
-                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__800.webp",
-                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-5-_MG_9498__2560.webp",
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-6-_MG_9505__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-6-_MG_9505__2560.webp",
+                    "b": 2808,
+                    "h": 3744,
+                    "name": "220623-6-_MG_9505.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-6-_MG_9505.jpg"
+                },
+                {
+                    "k": "bilder-cache/projekte/2022-06-23 NordLB/220623-9-_MG_9567__800.webp",
+                    "m": "bilder-cache/projekte/2022-06-23 NordLB/220623-9-_MG_9567__2560.webp",
                     "b": 2560,
                     "h": 3840,
-                    "name": "220623-5-_MG_9498.jpg",
-                    "original": "projekte/2022-06-23 NordLB/220623-5-_MG_9498.jpg"
+                    "name": "220623-9-_MG_9567.jpg",
+                    "original": "projekte/2022-06-23 NordLB/220623-9-_MG_9567.jpg"
                 }
             ],
             "bilder": [

@@ -188,6 +188,34 @@ html {
     will-change: transform;
 }
 
+/* Hochkant-Slide: Bild in voller Hero-Hoehe, die Seiten werden
+   mit beschnittenen Kopien gefuellt (wie die Filmstreifen-Kacheln).
+   Das Kopien-Mosaik setzt JS pro Slide als Hintergrundbild ein. */
+.slide-kopien {
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-size: auto 100%;
+    background-repeat: repeat-x;
+}
+
+.slide-kopien::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--streifen-schleier);
+    pointer-events: none;
+}
+
+.slide-mitte {
+    position: relative;
+    display: block;
+    height: 100%;
+    width: auto;
+    margin: 0 auto;
+    z-index: 1;
+}
+
 /* Unsichtbare Klickzonen zum manuellen Blättern in der Slideshow */
 .nav-zone {
     position: absolute;

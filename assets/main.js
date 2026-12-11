@@ -23,8 +23,29 @@ const SLIDE_DAUER_MS = 900;
 
 function baueSlideshow(container, bilder, dauerMs = 6000) {
     const slides = bilder.map((bild) => {
+        /* Mittel-Version für die große Slideshow */
+        if (bild.b && bild.h && bild.h > bild.b) {
+            /* Hochkant: Bild in voller Hero-Hoehe zeigen, die Seiten
+               mit beschnittenen Kopien fuellen (wie die Filmstreifen-
+               kacheln). Der Schleier liegt per CSS ueber der Kopien-
+               ebene, die Wiederholung uebernimmt background-repeat. */
+            const sld = document.createElement('div');
+            sld.className = 'slide';
+            const kopien = document.createElement('div');
+            kopien.className = 'slide-kopien';
+            kopien.style.backgroundImage =
+                'url("' + bild.k.replace(/"/g, '%22') + '")';
+            sld.appendChild(kopien);
+            const mitte = document.createElement('img');
+            mitte.src = bild.m;
+            mitte.alt = '';
+            mitte.className = 'slide-mitte';
+            sld.appendChild(mitte);
+            container.appendChild(sld);
+            return sld;
+        }
         const img = document.createElement('img');
-        img.src = bild.m; /* Mittel-Version für die große Slideshow */
+        img.src = bild.m;
         img.alt = '';
         img.className = 'slide';
         container.appendChild(img);
